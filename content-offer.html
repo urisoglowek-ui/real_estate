@@ -6,11 +6,11 @@ layout: null
 {% raw %}<!DOCTYPE html>
 <html lang="he" dir="rtl" data-own-reveal><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Content Accelerator — זוגלובק</title>
+<title>Always On — זוגלובק</title>
 <meta name="description" content="אתם המומחים. אנחנו המדיה. תוכן שנבנה לכל רשת בנפרד, כל יום — בסגנון שלכם.">
 <link rel="canonical" href="https://soglowekcapital.com/content-offer.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Soglowek Capital">
-<meta property="og:title" content="Content Accelerator — זוגלובק"><meta property="og:description" content="אתם המומחים. אנחנו המדיה. תוכן שנבנה לכל רשת בנפרד, כל יום — בסגנון שלכם.">
+<meta property="og:title" content="Always On — זוגלובק"><meta property="og:description" content="אתם המומחים. אנחנו המדיה. תוכן שנבנה לכל רשת בנפרד, כל יום — בסגנון שלכם.">
 <meta property="og:url" content="https://soglowekcapital.com/content-offer.html"><meta property="og:image" content="https://soglowekcapital.com/logo.png">
 <meta name="twitter:card" content="summary">
 <link rel="alternate" type="application/atom+xml" title="Soglowek Capital — Blog" href="/blog/feed.xml">
@@ -193,7 +193,7 @@ layout: null
 .bighead{margin-top:44px;font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1.25;color:var(--white);max-width:30ch}
 #method .bighead{margin-top:0}
 
-/* AI agents network (proprietary technology) */
+/* AI agents network */
 .agents{margin:clamp(40px,5vw,64px) 0 0;border:1px solid rgba(143,163,184,.18);border-radius:18px;background:linear-gradient(180deg,#0E141B,#0B0F14);padding:18px 18px 22px;overflow:hidden}
 .agents svg{display:block;width:100%;height:auto}
 .ag-top{display:flex;justify-content:space-between;align-items:center;direction:ltr;font:600 .78rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:var(--steel);padding:0 4px 8px}
@@ -234,7 +234,7 @@ layout: null
   .ag-log span{overflow:hidden;text-overflow:ellipsis}
 }
 .bighead-sub{margin-top:22px;max-width:60ch;font-size:1.2rem;line-height:1.7}
-/* OmniCore v2: stages */
+/* agent diagram: stages */
 .agents .band{fill:#8FA3B8;fill-opacity:.035;stroke:#8FA3B8;stroke-opacity:.12;stroke-dasharray:3 5}
 .agents .stage{fill:#FFB454;font:600 10px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-anchor:start;direction:ltr}
 .agents .stage-he{fill:#8FA3B8;font:600 12px var(--sans);text-anchor:end;direction:ltr;unicode-bidi:plaintext}
@@ -291,7 +291,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
 .tier-list li b{color:var(--white);font-weight:600}
 /* tier details: the sell on the right, the facts and price on the left */
 .plans{display:grid;gap:clamp(64px,8vw,112px);margin-top:48px}
-.plan-detail{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:start;border-top:1px solid #2A3845;padding-top:clamp(32px,4vw,48px);scroll-margin-top:90px}
+.plan-detail{position:relative;display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:start;border-top:1px solid #2A3845;padding-top:clamp(32px,4vw,48px);scroll-margin-top:90px}
 .plan-detail:target{border-top:2px solid var(--amber)}
 .pd-head{margin-top:12px;font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.2}
 .pd-pitch{margin-top:18px;font-size:1.12rem;color:var(--body);max-width:56ch}
@@ -309,7 +309,10 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
 .cmp{width:100%;min-width:720px;border-collapse:collapse}
 .cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid #2A3845;text-align:start;vertical-align:top;line-height:1.6;color:var(--body)}
 .cmp tbody th{width:18%;font-weight:600;color:var(--white)}
-.cmp thead th{border-bottom:2px solid #2A3845;font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--white);vertical-align:bottom}
+.cmp thead th{border-bottom:2px solid #2A3845;font-family:var(--serif);font-weight:400;font-size:clamp(1.15rem,1.5vw,1.45rem);line-height:1.15;color:var(--white);vertical-align:bottom}
+.alias{display:block;height:0;scroll-margin-top:90px}
+#always-on{scroll-margin-top:120px}
+.plan-detail>.alias{position:absolute;top:0;width:1px;height:1px;overflow:hidden}
 .cmp .rec{background:rgba(255,180,84,.06)}
 .cmp thead th.rec{border-bottom-color:var(--amber);color:var(--amber)}
 .cmp-rec{display:inline-block;margin-bottom:8px;padding:2px 12px;border-radius:999px;background:var(--amber);color:#0B0F14;font:700 .8rem var(--sans)}
@@ -350,8 +353,8 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
 <header class="hero"><div class="wrap">
   <div>
     <p class="label ov">מחלקת המדיה שלכם</p>
-    <h1 class="ov" dir="ltr" style="text-align:right">Content <span class="hand">Accelerator</span></h1>
-    <p class="powered ov">מופעל על ידי טכנולוגיית <bdi dir="ltr">OmniCore</bdi> הקניינית</p>
+    <span id="content-accelerator" class="alias"></span>
+    <h1 class="ov" id="always-on" dir="ltr" style="text-align:right">Always<br><span class="hand">On</span></h1>
     <p class="tagline ov">אתם המומחים. <span class="hand">אנחנו המדיה.</span></p>
     <p class="lede ov">אנחנו הופכים את המומחיות שלכם לנוכחות דיגיטלית קבועה ולזרם לקוחות — תוכן שנבנה לכל רשת בנפרד, כל יום, בלי שתעמדו מול מצלמה כל שבוע.</p>
     <div class="ctas ov">
@@ -391,12 +394,12 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
 <section id="method"><div class="wrap">
   <div class="solution ov">
     <p class="label"><span class="n">02</span> הפתרון</p>
-    <h3 class="bighead solhead"><bdi dir="ltr">Content Accelerator</bdi> — <span class="hand">ערוץ המדיה שלכם, על טייס אוטומטי.</span></h3>
+    <h3 class="bighead solhead"><bdi dir="ltr">Always On</bdi> — <span class="hand">ערוץ המדיה שלכם, על טייס אוטומטי.</span></h3>
     <p class="solsub"><b>שלושה מסלולים, החל מ-₪650 בחודש</b><span>עד כמעט 300 פרסומים בחודש בשש רשתות, שנוצרים על ידי מערכת שלומדת את העסק ואת התחרות שלכם.</span></p>
   </div>
-    <p class="lede ov bighead-sub"><b><bdi dir="ltr">Content Accelerator</bdi></b> מופעל על ידי טכנולוגיית <bdi dir="ltr">OmniCore</bdi> הקניינית — הניסיון השיווקי המצטבר של יותר מ-20 שנה, בשילוב עם בינה מלאכותית. המערכת שלנו לומדת את העסק שלכם, כותבת, עורכת, מעצבת ומפרסמת — בסגנון שלכם, בכל הרשתות, כל יום. אתם מקבלים את התוצאה של משרד פרסום, בלי לנהל אף אחד.</p>
-  <figure class="agents ov" aria-label="OmniCore: שלושה שלבים של סוכני בינה מלאכותית — מודיעין, יצירה, הפצה ולידים — שעובדים יחד ומתקשרים זה עם זה. טכנולוגיה קניינית.">
-    <div class="ag-top"><span class="ag-live"><i></i>LIVE · 12 AGENTS</span><span>OmniCore — Proprietary Technology</span></div>
+    <p class="lede ov bighead-sub"><b><bdi dir="ltr">Always On</bdi></b> — המערכת שלנו לומדת את העסק שלכם, כותבת, עורכת, מעצבת ומפרסמת — בסגנון שלכם, בכל הרשתות, כל יום. אתם מקבלים את התוצאה של משרד פרסום, בלי לנהל אף אחד.</p>
+  <figure class="agents ov" aria-label="שלושה שלבים — מודיעין, יצירה, הפצה ולידים — שעובדים יחד.">
+    <div class="ag-top"><span class="ag-live"><i></i>LIVE · 12 AGENTS</span></div>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
       <radialGradient id="ag-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFB454" stop-opacity=".35"/><stop offset="1" stop-color="#FFB454" stop-opacity="0"/></radialGradient>
       <pattern id="ag-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8FA3B8" stroke-opacity=".07"/></pattern>
@@ -414,7 +417,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
 <text x="980" y="572" class="stage-he">הפצה ולידים</text>
 <g class="ag-links" fill="none"><path id="ag-d0" d="M230 121.0 C 230 222.5, 500 234, 500 294"/><path id="ag-d1" d="M500 121.0 C 500 222.5, 500 234, 500 294"/><path id="ag-d2" d="M770 121.0 C 770 222.5, 500 234, 500 294"/><path id="ag-d3" d="M285.0 260 C 392.5 260, 392.5 350, 444 350"/><path id="ag-d4" d="M285.0 350 C 392.5 350, 392.5 350, 444 350"/><path id="ag-d5" d="M285.0 440 C 392.5 440, 392.5 350, 444 350"/><path id="ag-d6" d="M715.0 260 C 607.5 260, 607.5 350, 556 350"/><path id="ag-d7" d="M715.0 350 C 607.5 350, 607.5 350, 556 350"/><path id="ag-d8" d="M715.0 440 C 607.5 440, 607.5 350, 556 350"/><path id="ag-d9" d="M500 406 C 500 466, 230 480.0, 230 584.0"/><path id="ag-d10" d="M500 406 C 500 466, 500 480.0, 500 584.0"/><path id="ag-d11" d="M500 406 C 500 466, 770 480.0, 770 584.0"/><path id="ag-dp0" class="peer" d="M325.0 95 L405.0 95"/><path id="ag-dp1" class="peer" d="M595.0 95 L675.0 95"/><path id="ag-dp2" class="peer" d="M325.0 610 L405.0 610"/><path id="ag-dp3" class="peer" d="M595.0 610 L675.0 610"/><path id="ag-dp4" class="peer" d="M190 286.0 L190 324.0"/><path id="ag-dp5" class="peer" d="M190 376.0 L190 414.0"/><path id="ag-dp6" class="peer" d="M810 286.0 L810 324.0"/><path id="ag-dp7" class="peer" d="M810 376.0 L810 414.0"/></g>
 <g class="ag-packets"><circle r="3.6"><animateMotion dur="2.7s" repeatCount="indefinite" begin="0.3s"><mpath href="#ag-d0"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0.1s"><mpath href="#ag-d1"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.1s" repeatCount="indefinite" begin="0.7s"><mpath href="#ag-d2"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="1.0s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#ag-d3"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="0.9s"><mpath href="#ag-d4"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="0.2s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#ag-d5"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.9s" repeatCount="indefinite" begin="1.7s"><mpath href="#ag-d6"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.4s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#ag-d7"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.2s" repeatCount="indefinite" begin="1.9s"><mpath href="#ag-d8"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.1s" repeatCount="indefinite" begin="0.8s"><mpath href="#ag-d9"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.8s" repeatCount="indefinite" begin="0.1s"><mpath href="#ag-d10"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.6s" repeatCount="indefinite" begin="0.6s"><mpath href="#ag-d11"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="2.8s" repeatCount="indefinite" begin="0.2s"><mpath href="#ag-dp0"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.1s" repeatCount="indefinite" begin="1.6s"><mpath href="#ag-dp1"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="2.9s" repeatCount="indefinite" begin="1.2s"><mpath href="#ag-dp2"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.6s" repeatCount="indefinite" begin="0.7s"><mpath href="#ag-dp3"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.5s" repeatCount="indefinite" begin="0.1s"><mpath href="#ag-dp4"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="2.7s" repeatCount="indefinite" begin="0.4s"><mpath href="#ag-dp5"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.7s" repeatCount="indefinite" begin="0.9s"><mpath href="#ag-dp6"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.1s" repeatCount="indefinite" begin="1.2s"><mpath href="#ag-dp7"/></animateMotion></circle></g>
-<g class="ag-core"><circle cx="500" cy="350" r="123" fill="url(#ag-glow)"/><circle class="ring r1" style="transform-origin:500px 350px" cx="500" cy="350" r="70"/><circle class="ring r2" style="transform-origin:500px 350px" cx="500" cy="350" r="84"/><circle cx="500" cy="350" r="56" class="core-disc"/><text x="500" y="348" class="core-t" style="font-size:16px">המנוע שלנו</text><text x="500" y="366" class="core-s">OmniCore</text></g>
+<g class="ag-core"><circle cx="500" cy="350" r="123" fill="url(#ag-glow)"/><circle class="ring r1" style="transform-origin:500px 350px" cx="500" cy="350" r="70"/><circle class="ring r2" style="transform-origin:500px 350px" cx="500" cy="350" r="84"/><circle cx="500" cy="350" r="56" class="core-disc"/><text x="500" y="355" class="core-t" style="font-size:16px">המנוע שלנו</text></g>
 <g class="ag-node" style="--d:0.0s"><rect x="135" y="69" width="190" height="52" rx="10"/><circle class="st" cx="148" cy="82" r="3.5"/><text x="230" y="94" class="n" style="font-size:15px">סוכן מחקר מתחרים</text><text x="230" y="110" class="m" style="font-size:9px">AGENT_01 · COMPETITORS</text></g>
 <g class="ag-node" style="--d:0.4s"><rect x="405" y="69" width="190" height="52" rx="10"/><circle class="st" cx="418" cy="82" r="3.5"/><text x="500" y="94" class="n" style="font-size:15px">סוכן סריקת חדשות</text><text x="500" y="110" class="m" style="font-size:9px">AGENT_02 · NEWS_FEED</text></g>
 <g class="ag-node" style="--d:0.8s"><rect x="675" y="69" width="190" height="52" rx="10"/><circle class="st" cx="688" cy="82" r="3.5"/><text x="770" y="94" class="n" style="font-size:15px">סוכן Real-Time Marketing</text><text x="770" y="110" class="m" style="font-size:9px">AGENT_03 · TRENDS_LIVE</text></g>
@@ -441,7 +444,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
 <text x="388" y="632" class="stage-he">הפצה ולידים</text>
 <g class="ag-links" fill="none"><path id="ag-m0" d="M72 116.0 C 72 236.0, 200 282, 200 342"/><path id="ag-m1" d="M200 116.0 C 200 236.0, 200 282, 200 342"/><path id="ag-m2" d="M328 116.0 C 328 236.0, 200 282, 200 342"/><path id="ag-m3" d="M129.0 290 C 164.5 290, 164.5 380, 162 380"/><path id="ag-m4" d="M129.0 380 C 164.5 380, 164.5 380, 162 380"/><path id="ag-m5" d="M129.0 470 C 164.5 470, 164.5 380, 162 380"/><path id="ag-m6" d="M271.0 290 C 235.5 290, 235.5 380, 238 380"/><path id="ag-m7" d="M271.0 380 C 235.5 380, 235.5 380, 238 380"/><path id="ag-m8" d="M271.0 470 C 235.5 470, 235.5 380, 238 380"/><path id="ag-m9" d="M200 418 C 200 478, 72 524.0, 72 644.0"/><path id="ag-m10" d="M200 418 C 200 478, 200 524.0, 200 644.0"/><path id="ag-m11" d="M200 418 C 200 478, 328 524.0, 328 644.0"/><path id="ag-mp0" class="peer" d="M133.0 92 L139.0 92"/><path id="ag-mp1" class="peer" d="M261.0 92 L267.0 92"/><path id="ag-mp2" class="peer" d="M133.0 668 L139.0 668"/><path id="ag-mp3" class="peer" d="M261.0 668 L267.0 668"/><path id="ag-mp4" class="peer" d="M68 314.0 L68 356.0"/><path id="ag-mp5" class="peer" d="M68 404.0 L68 446.0"/><path id="ag-mp6" class="peer" d="M332 314.0 L332 356.0"/><path id="ag-mp7" class="peer" d="M332 404.0 L332 446.0"/></g>
 <g class="ag-packets"><circle r="3.6"><animateMotion dur="2.9s" repeatCount="indefinite" begin="0.6s"><mpath href="#ag-m0"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.5s" repeatCount="indefinite" begin="1.4s"><mpath href="#ag-m1"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.6s" repeatCount="indefinite" begin="1.1s"><mpath href="#ag-m2"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.0s" repeatCount="indefinite" begin="1.8s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#ag-m3"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.4s" repeatCount="indefinite" begin="0.6s"><mpath href="#ag-m4"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.8s" repeatCount="indefinite" begin="0.2s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#ag-m5"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.9s" repeatCount="indefinite" begin="1.5s"><mpath href="#ag-m6"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.0s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#ag-m7"/></animateMotion></circle><circle r="3.6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="1.3s"><mpath href="#ag-m8"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.4s" repeatCount="indefinite" begin="1.1s"><mpath href="#ag-m9"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.6s" repeatCount="indefinite" begin="0.6s"><mpath href="#ag-m10"/></animateMotion></circle><circle r="3.6"><animateMotion dur="3.3s" repeatCount="indefinite" begin="1.2s"><mpath href="#ag-m11"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.5s" repeatCount="indefinite" begin="0.9s"><mpath href="#ag-mp0"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.9s" repeatCount="indefinite" begin="1.9s"><mpath href="#ag-mp1"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.4s" repeatCount="indefinite" begin="1.3s"><mpath href="#ag-mp2"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="2.7s" repeatCount="indefinite" begin="1.4s"><mpath href="#ag-mp3"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.6s" repeatCount="indefinite" begin="2.0s"><mpath href="#ag-mp4"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.9s" repeatCount="indefinite" begin="0.6s"><mpath href="#ag-mp5"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="3.2s" repeatCount="indefinite" begin="1.3s"><mpath href="#ag-mp6"/></animateMotion></circle><circle r="2.6" class="pk2"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.9s"><mpath href="#ag-mp7"/></animateMotion></circle></g>
-<g class="ag-core"><circle cx="200" cy="380" r="84" fill="url(#ag-glow)"/><circle class="ring r1" style="transform-origin:200px 380px" cx="200" cy="380" r="52"/><circle class="ring r2" style="transform-origin:200px 380px" cx="200" cy="380" r="66"/><circle cx="200" cy="380" r="38" class="core-disc"/><text x="200" y="378" class="core-t" style="font-size:12px">המנוע שלנו</text><text x="200" y="392" class="core-s">OmniCore</text></g>
+<g class="ag-core"><circle cx="200" cy="380" r="84" fill="url(#ag-glow)"/><circle class="ring r1" style="transform-origin:200px 380px" cx="200" cy="380" r="52"/><circle class="ring r2" style="transform-origin:200px 380px" cx="200" cy="380" r="66"/><circle cx="200" cy="380" r="38" class="core-disc"/><text x="200" y="384" class="core-t" style="font-size:12px">המנוע שלנו</text></g>
 <g class="ag-node" style="--d:0.0s"><rect x="11" y="68" width="122" height="48" rx="10"/><circle class="st" cx="24" cy="81" r="3.5"/><text x="72" y="91" class="n" style="font-size:10.5px">סוכן מחקר מתחרים</text><text x="72" y="104" class="m" style="font-size:6.5px">AGENT_01 · COMPETITORS</text></g>
 <g class="ag-node" style="--d:0.4s"><rect x="139" y="68" width="122" height="48" rx="10"/><circle class="st" cx="152" cy="81" r="3.5"/><text x="200" y="91" class="n" style="font-size:10.5px">סוכן סריקת חדשות</text><text x="200" y="104" class="m" style="font-size:6.5px">AGENT_02 · NEWS_FEED</text></g>
 <g class="ag-node" style="--d:0.8s"><rect x="267" y="68" width="122" height="48" rx="10"/><circle class="st" cx="280" cy="81" r="3.5"/><text x="328" y="91" class="n" style="font-size:10.5px">סוכן Real-Time Marketing</text><text x="328" y="104" class="m" style="font-size:6.5px">AGENT_03 · TRENDS_LIVE</text></g>
@@ -463,7 +466,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
       <span>&gt; agent_10.distribute → 6 platforms scheduled ✓</span>
       <span>&gt; agent_12.leads → new lead → inbox ✓</span>
     </div>
-    <figcaption>טכנולוגיה קניינית שפיתחנו: שלושה שלבים של סוכני בינה מלאכותית — מודיעין, יצירה, הפצה — שמעבירים מידע זה לזה ומפיקים את התוכן שלכם, כל יום.</figcaption>
+    <figcaption>שלושה שלבים — מודיעין, יצירה, הפצה — שמעבירים מידע זה לזה ומפיקים את התוכן שלכם, כל יום.</figcaption>
   </figure>
 
   <p class="statement ov">אנחנו עושים את החיבורים. אתם מקבלים את התוצאה.</p>
@@ -517,7 +520,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
     <li class="ov"><b>פרסום</b><span>הקמתי וניהלתי משרד פרסום, ובניתי מותגים וקמפיינים ללקוחות.</span></li>
     <li class="ov"><b>קורסים דיגיטליים</b><span>הפקתי את הקורסים הדיגיטליים הגדולים בישראל, ביניהם אבא חטוב ופרויקט 001.</span></li>
     <li class="ov"><b>נדל״ן בפלורידה</b><span>שיווק ופרסום לפרויקטים בשווי של יותר ממיליארד דולר, ואירוע ההשקה של מגדל רוש בובואה — 1,200 אורחים וסיקור ברשת אי-בי-סי.</span></li>
-    <li class="ov"><b>היום</b><span>בעלים של חברת נדל״ן מתרחבת בפלורידה, ושל <bdi dir="ltr">Content Accelerator</bdi>.</span></li>
+    <li class="ov"><b>היום</b><span>בעלים של חברת נדל״ן מתרחבת בפלורידה, ושל <bdi dir="ltr">Always On</bdi>.</span></li>
   </ul>
   <div class="shots three why-shots">
     <figure class="ov"><img src="/media/proof/news-tampabay28.jpg" alt="סיקור בחדשות רשת אי-בי-סי על קמפיין הבניינים הוורודים" loading="lazy"><figcaption>בחדשות רשת אי-בי-סי בטמפה</figcaption></figure>
@@ -598,7 +601,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
   <p class="cmp-hint">החליקו הצידה כדי לראות את כל המסלולים ←</p>
   <div class="cmp-wrap ov">
     <table class="cmp">
-      <thead><tr><th scope="col"><span class="cmp-note">כמויות לחודש</span></th><th scope="col" class="rec"><span class="cmp-rec">מומלץ</span><span dir="ltr">Presence</span></th><th scope="col"><span dir="ltr">Growth</span></th><th scope="col"><span dir="ltr">OmniPresence</span></th></tr></thead>
+      <thead><tr><th scope="col"><span class="cmp-note">כמויות לחודש</span></th><th scope="col" class="rec"><span class="cmp-rec">מומלץ</span><span dir="ltr">Always On Essential</span></th><th scope="col"><span dir="ltr">Always On Plus</span></th><th scope="col"><span dir="ltr">Always On Max</span></th></tr></thead>
       <tbody>
         <tr><th scope="row">מחיר חודשי</th><td class="rec"><b class="cmp-price">₪650</b></td><td><b class="cmp-price">₪1,490</b></td><td><b class="cmp-price">₪3,450</b></td></tr>
         <tr><th scope="row">דמי הקמה</th><td class="rec">אין</td><td>אין</td><td>₪1,950</td></tr>
@@ -612,7 +615,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
         <tr><th scope="row">עלות ליחידה</th><td class="rec"><b class="cmp-unit">כ-₪15.5</b></td><td><b class="cmp-unit">כ-₪13.8</b></td><td><b class="cmp-unit">כ-₪11.7</b></td></tr>
         <tr><th scope="row">מערכות</th><td class="rec">—</td><td>—</td><td>אווטאר AI ושיבוט קול, דף נחיתה, DM שאוסף לידים</td></tr>
         <tr><th scope="row">מומלץ עבור</th><td class="rec">עצמאים ועסקים שמתחילים ברשתות, ורוצים נוכחות קבועה בלי השקעה גדולה</td><td>עסקים פעילים שרוצים להיות הנוכחות הבולטת בתחום, כל יום</td><td>מובילים בתחום שצריכים לידים, ולא רוצים לעמוד מול מצלמה</td></tr>
-        <tr class="cmp-actions"><th scope="row"></th><td class="rec"><a class="tlink primary cmp-pay" href="https://buy.stripe.com/bJe7sN6KD3sg6qz1Os3sI02" data-tier="Presence">לתשלום</a><a class="cmp-more" href="#plan-presence">לכל הפרטים</a></td><td><a class="tlink cmp-pay" href="#start" data-tier="Growth">לתשלום</a><a class="cmp-more" href="#plan-growth">לכל הפרטים</a></td><td><a class="tlink cmp-pay" href="#start" data-tier="OmniPresence">לתשלום</a><a class="cmp-more" href="#plan-omnipresence">לכל הפרטים</a></td></tr>
+        <tr class="cmp-actions"><th scope="row"></th><td class="rec"><a class="tlink primary cmp-pay" href="https://buy.stripe.com/bJe7sN6KD3sg6qz1Os3sI02" data-tier="Always On Essential">לתשלום</a><a class="cmp-more" href="#plan-presence">לכל הפרטים</a></td><td><a class="tlink cmp-pay" href="#start" data-tier="Always On Plus">לתשלום</a><a class="cmp-more" href="#plan-growth">לכל הפרטים</a></td><td><a class="tlink cmp-pay" href="#start" data-tier="Always On Max">לתשלום</a><a class="cmp-more" href="#plan-omnipresence">לכל הפרטים</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -623,7 +626,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
       <p class="setup" style="margin-top:10px;color:var(--steel)">כל המחירים ללא מע״מ. יום הפקה באולפן עם צלם וידאו וצלם סטילס — בתוספת תשלום, בכל מסלול.</p>
       <ul class="terms">
         <li><b>עוזבים בכל רגע.</b> בלי התחייבות. החודש שבו עוזבים משולם במלואו, ואין החזר על חודש.</li>
-        <li><b>משלמים בסוף החודש.</b> את הריטיינר משלמים בסוף כל חודש עבודה. דמי הקמה יש רק ב-<bdi>OmniPresence</bdi>, ומשלמים אותם בהצטרפות.</li>
+        <li><b>משלמים בסוף החודש.</b> את הריטיינר משלמים בסוף כל חודש עבודה. דמי הקמה יש רק ב-<bdi dir="ltr">Always On Max</bdi>, ומשלמים אותם בהצטרפות.</li>
         <li><b>תוצאות.</b> אנחנו ממליצים לתת לזה 3 חודשים — זה הזמן שלוקח לרשתות ולקהל להכיר אתכם.</li>
         <li><b>הכול שלכם.</b> כל התוכן — בבעלותכם המלאה, גם אם תעזבו.</li>
       </ul>
@@ -639,8 +642,9 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
   </div>
   <div class="plans">
   <article class="plan-detail" id="plan-presence">
+    <span id="plan-essential" class="alias"></span>
     <div class="pd-sell ov">
-      <p class="label" dir="ltr" style="text-align:right">Presence</p>
+      <p class="label" dir="ltr" style="text-align:right">Always On Essential</p>
       <h3 class="pd-head">המסלול המומלץ. <span class="hand">נוכחות קבועה, בלי כאב ראש.</span></h3>
       <p class="pd-pitch">במקום להיעלם מהפיד לשבועות — אתם שם כל שבוע, ברמה של מותג מוביל. אנחנו לומדים את העסק שלכם, בונים לכם קול ושפה ויזואלית, ומעלים תוכן שנבנה לכל רשת בנפרד. אתם רק מאשרים.</p>
       <h4 class="pd-sub">למי זה מתאים</h4>
@@ -655,19 +659,20 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
       <p class="tier-price" style="margin-top:28px">₪650<small>לחודש</small></p>
       <p class="tier-setup">בלי דמי הקמה · ללא מע״מ · בלי התחייבות</p>
       <p class="tier-per"><b>כ-₪15.5</b> לפוסט שמתפרסם</p>
-      <a class="tlink primary pd-cta" href="https://buy.stripe.com/bJe7sN6KD3sg6qz1Os3sI02" data-tier="Presence">מתחילים ב-<span dir="ltr">Presence</span></a>
+      <a class="tlink primary pd-cta" href="https://buy.stripe.com/bJe7sN6KD3sg6qz1Os3sI02" data-tier="Always On Essential">מתחילים ב-<span dir="ltr">Always On Essential</span></a>
       <p class="pd-pay">תשלום מאובטח בכרטיס אשראי. היום לא יורד כלום מהכרטיס. הריטיינר הראשון יורד בסוף החודש הראשון, ואפשר לבטל בכל רגע.</p>
     </div>
   </article>
   <article class="plan-detail" id="plan-growth">
+    <span id="plan-plus" class="alias"></span>
     <div class="pd-sell ov">
-      <p class="label" dir="ltr" style="text-align:right">Growth</p>
+      <p class="label" dir="ltr" style="text-align:right">Always On Plus</p>
       <h3 class="pd-head">נוכחות יומיומית. <span class="hand">אתם בפיד שלהם כל יום.</span></h3>
-      <p class="pd-pitch">כל יום, בכל רשת שהלקוחות שלכם גוללים בה. כשהם צריכים את מה שאתם עושים — אתם השם הראשון שעולה להם בראש. פי 2.5 יותר פרסומים מ-<bdi>Presence</bdi>, ברשתות שבהן נמצאים גם לקוחות עסקיים, ובמחיר נמוך יותר לכל פוסט.</p>
+      <p class="pd-pitch">כל יום, בכל רשת שהלקוחות שלכם גוללים בה. כשהם צריכים את מה שאתם עושים — אתם השם הראשון שעולה להם בראש. פי 2.5 יותר פרסומים מ-<bdi dir="ltr">Always On Essential</bdi>, ברשתות שבהן נמצאים גם לקוחות עסקיים, ובמחיר נמוך יותר לכל פוסט.</p>
       <h4 class="pd-sub">למי זה מתאים</h4>
       <ul class="pd-fit"><li>עסק פעיל ומבוסס שרוצה להיות הנוכחות הבולטת בתחום</li><li>מי שרוב הלקוחות שלו מגיעים מהמלצות — ורוצה עוד</li><li>נותני שירות מקצועיים: מתווכים, יועצי משכנתאות, מרפאות, יועצים ומאמנים</li></ul>
       <h4 class="pd-sub">כלול במסלול</h4>
-      <ul class="pd-fit"><li>כל מה שב-<span dir="ltr">Presence</span></li><li>אסטרטגיית תוכן</li><li>דוח ושיחת אסטרטגיה חודשית</li></ul>
+      <ul class="pd-fit"><li>כל מה שב-<span dir="ltr">Always On Essential</span></li><li>אסטרטגיית תוכן</li><li>דוח ושיחת אסטרטגיה חודשית</li></ul>
     </div>
     <div class="pd-facts ov">
       <h4 class="pd-sub" style="margin-top:0">מה עולה, בכל שבוע</h4>
@@ -676,19 +681,20 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
       <p class="tier-price" style="margin-top:28px">₪1,490<small>לחודש</small></p>
       <p class="tier-setup">בלי דמי הקמה · ללא מע״מ · בלי התחייבות</p>
       <p class="tier-per"><b>כ-₪13.8</b> לפוסט שמתפרסם</p>
-      <a class="tlink primary pd-cta" href="#start" data-tier="Growth">מתחילים ב-<span dir="ltr">Growth</span></a>
+      <a class="tlink primary pd-cta" href="#start" data-tier="Always On Plus">מתחילים ב-<span dir="ltr">Always On Plus</span></a>
       <p class="pd-pay">תשלום מאובטח בכרטיס אשראי. היום לא יורד כלום מהכרטיס. הריטיינר הראשון יורד בסוף החודש הראשון, ואפשר לבטל בכל רגע.</p>
     </div>
   </article>
   <article class="plan-detail" id="plan-omnipresence">
+    <span id="plan-max" class="alias"></span>
     <div class="pd-sell ov">
-      <p class="label" dir="ltr" style="text-align:right">OmniPresence</p>
+      <p class="label" dir="ltr" style="text-align:right">Always On Max</p>
       <h3 class="pd-head">נוכחות מלאה. <span class="hand">ומערכת שמביאה לידים.</span></h3>
       <p class="pd-pitch">אתם לא צריכים לעמוד מול מצלמה אף פעם: אווטאר AI שלכם מדבר בקול שלכם, בסרטון ארוך כל שבוע. דף נחיתה, מתנות דיגיטליות והודעות DM אוטומטיות הופכים עוקבים ללידים — בזמן שאתם עובדים. וכל זה במחיר הנמוך ביותר לפוסט.</p>
       <h4 class="pd-sub">למי זה מתאים</h4>
       <ul class="pd-fit"><li>מובילים בתחום שרוצים לשלוט בקטגוריה</li><li>מי שצריך לידים, לא רק חשיפה</li><li>מי שלא רוצה לעמוד מול מצלמה — ורוצה להופיע בכל מקום</li></ul>
       <h4 class="pd-sub">כלול במסלול</h4>
-      <ul class="pd-fit"><li>כל מה שב-<span dir="ltr">Growth</span></li><li>אווטאר AI שלכם ושיבוט קול</li><li>דף נחיתה ושתי מתנות דיגיטליות</li><li>הודעות DM אוטומטיות שאוספות לידים</li><li>דוח שבועי ושיחת אסטרטגיה חודשית</li></ul>
+      <ul class="pd-fit"><li>כל מה שב-<span dir="ltr">Always On Plus</span></li><li>אווטאר AI שלכם ושיבוט קול</li><li>דף נחיתה ושתי מתנות דיגיטליות</li><li>הודעות DM אוטומטיות שאוספות לידים</li><li>דוח שבועי ושיחת אסטרטגיה חודשית</li></ul>
     </div>
     <div class="pd-facts ov">
       <h4 class="pd-sub" style="margin-top:0">מה עולה, בכל שבוע</h4>
@@ -697,7 +703,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
       <p class="tier-price" style="margin-top:28px">₪3,450<small>לחודש</small></p>
       <p class="tier-setup">הקמה חד-פעמית: ₪1,950 · ללא מע״מ · בלי התחייבות</p>
       <p class="tier-per"><b>כ-₪11.7</b> לפוסט שמתפרסם</p>
-      <a class="tlink primary pd-cta" href="#start" data-tier="OmniPresence">מתחילים ב-<span dir="ltr">OmniPresence</span></a>
+      <a class="tlink primary pd-cta" href="#start" data-tier="Always On Max">מתחילים ב-<span dir="ltr">Always On Max</span></a>
       <p class="pd-pay">תשלום מאובטח בכרטיס אשראי. היום משלמים רק את דמי ההקמה (₪1,950). הריטיינר הראשון יורד בסוף החודש הראשון, ואפשר לבטל בכל רגע.</p>
     </div>
   </article>
@@ -715,10 +721,10 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
     <details class="ov"><summary>למי שייך התוכן?</summary><p>לכם. כל התוכן בבעלותכם המלאה.</p></details>
     <details class="ov"><summary>מה אם זה לא מתאים לי?</summary><p>אפשר לעזוב בכל רגע, בלי התחייבות. החודש שבו עוזבים משולם במלואו, ואין החזר על חודש.</p></details>
     <details class="ov"><summary>מתי רואים תוצאות?</summary><p>אנחנו ממליצים לתת לזה 3 חודשים. זה הזמן שלוקח לרשתות ולקהל להכיר אתכם.</p></details>
-    <details class="ov"><summary>איך משלמים?</summary><p>בכרטיס אשראי, דרך מערכת תשלום מאובטחת. את הריטיינר משלמים בסוף כל חודש עבודה. ב-<bdi>OmniPresence</bdi> יש גם דמי הקמה חד-פעמיים, שמשלמים בהצטרפות. ב-<bdi>Presence</bdi> וב-<bdi>Growth</bdi> אין דמי הקמה.</p></details>
+    <details class="ov"><summary>איך משלמים?</summary><p>בכרטיס אשראי, דרך מערכת תשלום מאובטחת. את הריטיינר משלמים בסוף כל חודש עבודה. ב-<bdi dir="ltr">Always On Max</bdi> יש גם דמי הקמה חד-פעמיים, שמשלמים בהצטרפות. ב-<bdi dir="ltr">Always On Essential</bdi> וב-<bdi dir="ltr">Always On Plus</bdi> אין דמי הקמה.</p></details>
     <details class="ov"><summary>תוך כמה זמן עולה תוכן?</summary><p>תוך כשבועיים מיום ההפקה.</p></details>
     <details class="ov"><summary>צריך תקציב פרסום?</summary><p>לא חובה. אם רוצים להאיץ, אנחנו ממליצים על 1,000 דולר לפחות בחודש לקמפיינים, המשולמים ישירות לפלטפורמות.</p></details>
-    <details class="ov"><summary>איזה מסלול מתאים לי?</summary><p>אנחנו ממליצים להתחיל ב-<bdi>Presence</bdi>: נוכחות קבועה בשלוש רשתות. רוצים להיות בפיד כל יום, בחמש רשתות? <bdi>Growth</bdi>. רוצים מערכת שמביאה לידים, בלי לעמוד מול מצלמה? <bdi>OmniPresence</bdi>. בשיחת ההיכרות נמליץ על מסלול אחד.</p></details>
+    <details class="ov"><summary>איזה מסלול מתאים לי?</summary><p>אנחנו ממליצים להתחיל ב-<bdi dir="ltr">Always On Essential</bdi>: נוכחות קבועה בשלוש רשתות. רוצים להיות בפיד כל יום, בחמש רשתות? <bdi dir="ltr">Always On Plus</bdi>. רוצים מערכת שמביאה לידים, בלי לעמוד מול מצלמה? <bdi dir="ltr">Always On Max</bdi>. בשיחת ההיכרות נמליץ על מסלול אחד.</p></details>
     <details class="ov"><summary>אפשר לעבור מסלול?</summary><p>כן. אפשר לעלות או לרדת מסלול בתחילת כל חודש.</p></details>
     <details class="ov"><summary>למה כל רשת מקבלת תוכן אחר?</summary><p>כי כל רשת מתגמלת דברים אחרים: טיקטוק את השניות הראשונות, אינסטגרם שמירות ושיתופים, לינקדאין סמכות מקצועית. אותו רעיון יוצא בגרסה נפרדת לכל רשת — במידות, באורך, בקצב ובשפה שלה.</p></details>
   </div>
@@ -743,7 +749,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
       <div><label for="f3">אימייל</label><input id="f3" name="email" type="email" required autocomplete="email" dir="ltr"></div>
       <div><label for="f4">תחום העיסוק</label><input id="f4" name="field" required></div>
       <div><label for="f5">אתר או אינסטגרם</label><input id="f5" name="site" dir="ltr"></div>
-      <div><label for="f6">מסלול</label><select id="f6" name="tier"><option value="">עוד לא החלטתי</option><option>Presence — ₪650</option><option>Growth — ₪1,490</option><option>OmniPresence — ₪3,450</option></select></div>
+      <div><label for="f6">מסלול</label><select id="f6" name="tier"><option value="">עוד לא החלטתי</option><option>Always On Essential — ₪650</option><option>Always On Plus — ₪1,490</option><option>Always On Max — ₪3,450</option></select></div>
       <button class="sendbtn" type="submit" id="fbtn">שלחו</button>
       <p class="note">בלי התחייבות. נחזור אליכם בהקדם.</p>
       <p id="fstatus" role="status" aria-live="polite"></p>
@@ -786,7 +792,7 @@ main section{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.5vw,36
     b.disabled=true; st.className=''; st.textContent='שולחים...';
     try{
       var fd=new FormData(f);
-      fd.append('_subject','Content Accelerator — ליד חדש'+(fd.get('tier')?' · '+fd.get('tier'):''));
+      fd.append('_subject','Always On — ליד חדש'+(fd.get('tier')?' · '+fd.get('tier'):''));
       fd.append('_template','table');
       var r=await fetch('https://formsubmit.co/ajax/uri@soglowekcapital.com',{method:'POST',body:fd,headers:{'Accept':'application/json'}});
       if(!r.ok) throw 0;
