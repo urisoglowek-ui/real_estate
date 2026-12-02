@@ -3,11 +3,11 @@
    shared strings below use data-s="key". */
 (function(){
  var S={
-  he:{about:'אודות',blog:'בלוג',home:'הבית',services:'השירותים',deals:'העסקאות',tools:'המחשבונים',reports:'הדוחות',books:'הספרים',sm:'כסף חכם',mentorship:'הליווי',contact:'צרו קשר',menu:'תפריט',course:'הקורס',courses:'הקורסים',dealroom:'חדר העסקאות',s8:'Section 8',
+  he:{about:'אודות',blog:'בלוג',home:'הבית',services:'השירותים',deals:'העסקאות',tools:'המחשבונים',reports:'הדוחות',books:'הספרים',sm:'כסף חכם',mentorship:'הליווי',contact:'צרו קשר',menu:'תפריט',webinar:'וובינר חינמי',course:'הקורס',courses:'הקורסים',dealroom:'חדר העסקאות',s8:'Section 8',
       sig:'להיות הכי טוב — אצל אחרים זו שאיפה. <span>אצלנו זו ירושה.</span>',name:'אורי זוגלובק',disclaimer:'הכלים חינוכיים ואינם ייעוץ פיננסי, משפטי או מיסויי'},
-  en:{about:'About',blog:'Blog',home:'Home',services:'Services',deals:'Our Deals',tools:'Calculators',reports:'Reports',books:'The Books',sm:'Smart Money',mentorship:'Mentorship',contact:'Contact us',menu:'Menu',course:'The Course',courses:'Courses',dealroom:'The Deal Room',s8:'Section 8',
+  en:{about:'About',blog:'Blog',home:'Home',services:'Services',deals:'Our Deals',tools:'Calculators',reports:'Reports',books:'The Books',sm:'Smart Money',mentorship:'Mentorship',contact:'Contact us',menu:'Menu',webinar:'Free webinar',course:'The Course',courses:'Courses',dealroom:'The Deal Room',s8:'Section 8',
       sig:'Being the best — for others, an aspiration. <span>For us, an inheritance.</span>',name:'Uri Soglowek',disclaimer:'Educational tools only — not financial, legal or tax advice'},
-  es:{about:'Sobre mí',blog:'Blog',home:'Inicio',services:'Servicios',deals:'Operaciones',tools:'Calculadoras',reports:'Informes',books:'Los Libros',sm:'Dinero Inteligente',mentorship:'Mentoría',contact:'Contáctanos',menu:'Menú',course:'El Curso',courses:'Cursos',dealroom:'Deal Room',s8:'Section 8',
+  es:{about:'Sobre mí',blog:'Blog',home:'Inicio',services:'Servicios',deals:'Operaciones',tools:'Calculadoras',reports:'Informes',books:'Los Libros',sm:'Dinero Inteligente',mentorship:'Mentoría',contact:'Contáctanos',menu:'Menú',webinar:'Webinar gratis',course:'El Curso',courses:'Cursos',dealroom:'Deal Room',s8:'Section 8',
       sig:'Ser los mejores — para otros, una aspiración. <span>Para nosotros, una herencia.</span>',name:'Uri Soglowek',disclaimer:'Herramientas educativas — no constituyen asesoría financiera, legal o fiscal'}
  };
  var T=window.__T||{};
