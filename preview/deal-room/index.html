@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>חדר העסקאות: מסלול ליווי מלא — למשתתפי הוובינר המתקדם | זוגלובק קפיטל</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="מסלול ליווי מלא למשתתפי הוובינר המתקדם: איתור, חיתום וליווי לעסקת נדל״ן בפלורידה. התחייבות להצגת עסקה כשירה בתוך 120 יום, או החזר דמי התוכנית.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/preview/deal-room/assets/logo.png">
+  <style>
+    :root{
+      --asphalt:#0B0F14;
+      --panel:#121A22;
+      --amber:#FFB454;
+      --amber-deep:#F07818;
+      --steel:#8FA3B8;
+      --white:#F2F6FA;
+      --body:#DDE6EE;
+      --green:#5AD18F;
+      --line:#2A3845;
+      --serif:'Frank Ruhl Libre',Georgia,serif;
+      --sans:'Assistant',system-ui,sans-serif;
+      --gut:clamp(20px,5vw,64px);
+      --max:1240px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--asphalt);color:var(--white);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+    img{max-width:100%;height:auto;display:block}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+    .draft{
+      background:var(--amber);color:var(--asphalt);text-align:center;
+      font:700 .92rem var(--sans);padding:10px 16px;position:sticky;top:0;z-index:40;
+    }
+    .nav{display:flex;align-items:center;gap:20px;padding:18px 0;position:sticky;top:40px;z-index:30;background:rgba(11,15,20,.96);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand img{width:36px;height:47px;object-fit:contain}
+    .brand span{font-family:var(--serif);font-size:1.15rem;direction:ltr}
+    .nav .spacer{flex:1}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+      padding:0 26px;font:600 1.05rem var(--sans);text-decoration:none;cursor:pointer;border:0;
+      background:var(--amber);color:var(--asphalt);transition:background .2s,color .2s;
+    }
+    .btn:hover{background:var(--white);color:var(--asphalt)}
+    .btn-ghost{background:transparent;color:var(--amber);border:1px solid var(--amber)}
+    .btn-ghost:hover{background:var(--amber);color:var(--asphalt)}
+    .hero{padding:72px 0 88px}
+    .kicker{color:var(--amber);font-weight:600;letter-spacing:.04em;margin:0 0 18px}
+    h1,.h2{font-family:var(--serif);font-weight:300;letter-spacing:-.02em;line-height:1.08;margin:0}
+    h1{font-size:clamp(2.6rem,7vw,5.4rem);max-width:16ch}
+    .h2{font-size:clamp(2rem,4.2vw,3.4rem)}
+    .thesis{margin-top:28px;max-width:58ch;font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--steel);line-height:1.65}
+    .price-box{margin-top:36px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:62ch}
+    .price-box .amt{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,4vw,3rem);color:var(--amber);line-height:1}
+    .price-box p{margin:10px 0 0;color:var(--body)}
+    .meta{margin-top:20px;color:var(--steel);max-width:60ch}
+    .hero-actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+    section{padding:88px 0}
+    section + section{border-top:1px solid var(--line)}
+    .lede{font-size:1.15rem;color:var(--steel);max-width:60ch;margin-top:18px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px}
+    .card{background:var(--panel);padding:28px 28px 8px;border:1px solid var(--line)}
+    .card h3{margin:0 0 12px;font-size:1.15rem;color:var(--amber)}
+    .card ul,.plain ul{margin:0;padding:0 1.1em 16px}
+    .card li,.plain li{margin:0 0 10px}
+    .probs{margin:36px 0 0;padding:0;list-style:none;display:grid;gap:22px}
+    .probs li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+    .num{font-family:var(--serif);font-weight:300;font-size:1.7rem;color:var(--amber);line-height:1}
+    .about{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:48px;align-items:start;margin-top:40px}
+    .about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;background:var(--panel)}
+    .about .body p{font-family:var(--serif);font-size:1.15rem;line-height:1.8;color:var(--body);max-width:62ch;margin:0 0 1.1em}
+    .steps{margin:36px 0 0;padding:0;list-style:none;display:grid;gap:0}
+    .steps li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+    .steps li:last-child{border-bottom:1px solid var(--line)}
+    .steps .n{font-family:var(--serif);font-weight:300;font-size:1.8rem;color:var(--amber)}
+    .steps b{display:block;font-size:1.15rem;margin-bottom:4px}
+    .inc{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+    .inc article{border:1px solid var(--line);padding:22px 22px 8px;background:var(--panel)}
+    .inc h3{margin:0 0 8px;font-family:var(--serif);font-weight:400;font-size:1.25rem}
+    .inc p{color:var(--steel);margin:0 0 16px}
+    .note{margin-top:28px;color:var(--steel);max-width:70ch}
+    .pending{border:1px dashed var(--amber);color:var(--amber);padding:16px 18px;margin-top:18px}
+    .team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+    .team article{border-top:2px solid var(--amber);padding:18px 0}
+    .team b{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:400;margin-bottom:8px}
+    .team span{color:var(--steel);font-size:.98rem}
+    .fine h3{font-size:1.15rem;color:var(--amber);margin:32px 0 8px;font-family:var(--sans)}
+    .fine p,.fine li{max-width:70ch}
+    .example{margin-top:28px;border:1px solid var(--line);padding:22px 24px;background:var(--panel);max-width:70ch}
+    .example b{display:block;font-family:var(--serif);font-size:1.7rem;color:var(--amber);font-weight:300}
+    .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+    .slot{min-height:160px;border:1px dashed var(--line);color:var(--steel);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+    details{border-top:1px solid var(--line);padding:16px 0}
+    details:last-of-type{border-bottom:1px solid var(--line)}
+    summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'+';color:var(--amber);font-family:var(--serif);font-weight:300;font-size:1.4rem;line-height:1}
+    details[open] summary::after{content:'–'}
+    details p{margin:12px 0 0;color:var(--body);max-width:70ch}
+    form{margin-top:32px;max-width:720px}
+    .form-note{color:var(--steel);font-size:.95rem;margin:0 0 24px;max-width:62ch}
+    label{display:block;font-size:.9rem;font-weight:600;color:var(--steel);margin-top:22px}
+    input,select,textarea{
+      width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);
+      font:400 1.1rem var(--sans);color:var(--white);padding:12px 0;margin-top:4px;border-radius:0;
+    }
+    select{appearance:none;background:var(--asphalt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23FFB454' d='M0 0l6 8 6-8z'/%3E%3C/svg%3E") no-repeat left 8px center;padding-left:28px}
+    option{background:var(--panel);color:var(--white)}
+    input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--amber)}
+    textarea{min-height:120px;resize:vertical}
+    .form-actions{margin-top:32px}
+    .form-status{margin-top:16px;color:var(--steel)}
+    .form-status.ok{color:var(--green)}
+    footer{padding:88px 0 40px;color:var(--steel);border-top:1px solid var(--line)}
+    .fsig{font-family:var(--serif);font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.3;color:var(--white);margin:0 0 24px}
+    .fsig span{display:block;color:var(--amber)}
+    .legal{max-width:75ch;font-size:.92rem;line-height:1.7}
+    .mail{display:inline-block;margin-top:20px;font-family:var(--serif);font-size:1.2rem;text-decoration:none;color:var(--amber);direction:ltr}
+    @media (max-width:900px){
+      .split,.about,.inc,.team,.slots{grid-template-columns:1fr}
+      .hero{padding:48px 0 64px}
+      section{padding:64px 0}
+      .nav{top:48px}
+    }
+    @media (max-width:640px){
+      h1{font-size:clamp(2.2rem,12vw,3.2rem)}
+      .steps li{grid-template-columns:40px 1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="draft">טיוטה לבדיקת עורך דין ולאישור אורי. לא לפרסום.</div>
+
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="/preview/deal-room/assets/logo.png" alt="זוגלובק קפיטל">
+      <span>Soglowek Capital</span>
+    </a>
+    <div class="spacer"></div>
+    <a class="btn" href="#apply">הגשת מועמדות</a>
+  </div>
+
+  <header class="hero wrap" id="top">
+    <p class="kicker">למשתתפי הוובינר המתקדם בלבד</p>
+    <h1>חדר העסקאות: מסלול ליווי מלא</h1>
+    <p class="thesis">ליווי מקצועי בעברית, מהחיפוש ועד הסגירה, לעסקת נדל״ן בפלורידה. אנחנו מאתרים, בודקים, מציגים לכם עסקה כשירה ומלווים אתכם עד לסגירה ולשיפוץ. אם לא הצגנו לכם עסקה כשירה בתוך 120 יום, אתם מקבלים בחזרה את מלוא דמי התוכנית.</p>
+    <div class="price-box">
+      <div class="amt">6,099$</div>
+      <p>משתתפי הוובינר המתקדם מקבלים זיכוי של 500$ ששילמו, כך שהסכום לתשלום הוא <strong>5,599$</strong>.</p>
+    </div>
+    <p class="meta">מקומות מוגבלים: עד 5 משתתפים במקביל. ההרשמה מתחילה בטופס מועמדות. אחרי שיחת התאמה בזום, מי שיאושר יקבל קישור תשלום אישי. אין רכישה ישירה בעמוד זה.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#apply">הגשת מועמדות</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">למי זה מתאים, ולמי לא</h2>
+      <div class="split">
+        <div class="card">
+          <h3>זה מתאים לכם אם</h3>
+          <ul>
+            <li>השתתפתם בוובינר המתקדם, ואתם רוצים את הצעד הבא: ליווי מלא לעסקה.</li>
+            <li>אתם רוצים לקנות עסקת פליפ, BRRRR או נכס מניב בפלורידה, בלי לחפש לבד, לנחש ולנסוע בין בתים.</li>
+            <li>יש לכם הון עצמי של לפחות 50,000$ שאפשר להוכיח, ואתם מוכנים להשתמש בו בעסקה אמיתית.</li>
+            <li>אתם מוכנים לעבוד איתנו: להגיע לשיחות, להחליט בזמן, ולהעביר מסמכים כשמבקשים.</li>
+            <li>אתם רוצים צוות שכבר עובד בשטח, ולא רק חומר לימודי.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>זה לא מתאים אם</h3>
+          <ul>
+            <li>לא השתתפתם בוובינר המתקדם. המסלול הזה פתוח למשתתפי הוובינר המתקדם בלבד.</li>
+            <li>אין לכם עדיין הון עצמי, או שאתם רק רוצים ללמוד בלי כוונה לקנות. לזה יש את <a href="https://soglowekcapital.com/course.html">הקורס שלנו</a>.</li>
+            <li>אתם מחפשים מקום להשקיע כסף אצלנו או שותפות ברווחים. אין לנו מסלול כזה. כאן אתם קונים נכס בשם שלכם, ואנחנו נותנים שירות.</li>
+            <li>אתם מצפים שנחליט במקומכם. את ההחלטה על כל עסקה אתם מקבלים, בעצמכם.</li>
+            <li>אתם רוצים הבטחה לתוצאה כספית. אנחנו מתחייבים להצגת עסקה כשירה או להחזר דמי התוכנית, לא לרווח.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">הבעיה</h2>
+      <p class="lede">רוב מי שמנסה לקנות נדל״ן בארה״ב מרחוק נתקע לא בגלל חוסר רצון, אלא בגלל חמישה דברים:</p>
+      <ol class="probs">
+        <li><span class="num">1</span><div><strong>אין עסקאות לבחון.</strong> מה שמופיע באתרי המכירה פתוח לכולם, והמחיר כבר מתחרה. העסקאות הטובות נמכרות מחוץ לשוק, ומי שלא נמצא בשטח לא רואה אותן.</div></li>
+        <li><span class="num">2</span><div><strong>אין מי שיחשב את זה נכון.</strong> בלי חיתום מסודר קל לשלם יותר מדי על נכס ולהמעיט בעלות השיפוץ.</div></li>
+        <li><span class="num">3</span><div><strong>אין צוות.</strong> צריך מלווה, חברת טייטל, קבלן, מתווך, ומי שיפקח בשטח. למצוא כל אחד מהם מרחוק זה פרויקט בפני עצמו.</div></li>
+        <li><span class="num">4</span><div><strong>זה נעשה מרחוק.</strong> בלי עיניים בנכס, קשה לדעת מה באמת קורה בו.</div></li>
+        <li><span class="num">5</span><div><strong>אין זמן, ואין ודאות.</strong> שנה של חיפושים בלי עסקה אחת כשירה מתישה, ויקרה.</div></li>
+      </ol>
+      <p class="note">המסלול הזה נבנה כדי לפתור את החמישה האלה יחד, ובמסגרת זמן ברורה: 120 יום.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">הסיפור שלי</h2>
+      <div class="about">
+        <img src="/preview/deal-room/assets/uri-portrait.jpg" width="698" height="882" alt="אורי זוגלובק">
+        <div class="body">
+          <p>אני אורי זוגלובק, מייסד זוגלובק קפיטל.</p>
+          <p>כשהגעתי לארה״ב, אחרי אמצע שנות הארבעים שלי ועם משפחה, לא ידעתי כלום על נדל״ן אמריקאי. בבוקר עבדתי אצל קבלן, בשטח. בשאר היום ישבתי על חוקים, תהליכים ואישורים. נסעתי עשרות אלפי מיילים לישיבות של עיריות ורשויות, כדי לשבת מול האנשים שמאשרים תוכניות ולהבין את התהליך מבפנים.</p>
+          <p>אחרי כל זה הבנתי שני דברים. הראשון: מה שקובע הוא לא התיאוריה, אלא מי נמצא בשטח ויודע מה קורה בנכס. השני: העסקאות הטובות לא מגיעות לאנשים שמחכים להן באתרים, אלא לאנשים שיש להם צינור.</p>
+          <p>לכן בניתי את <strong>Sonar</strong>, מערכת לאיתור הזדמנויות off-market. בנינו אותה במשך כשנתיים, והיא מביאה כ־15 הזדמנויות off-market בשבוע. אלה הזדמנויות לבחינה, לא עסקאות כשירות, ולא כולן יתאימו לכם.</p>
+          <p>היום יש לנו שני שותפים בשטח, ועל כך נשענת המכסה של התוכנית.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">איך מצטרפים</h2>
+      <p class="lede">אין רכישה ישירה בעמוד. כך זה עובד:</p>
+      <ol class="steps">
+        <li><span class="n">1</span><div><b>מגישים מועמדות</b> בטופס שבעמוד.</div></li>
+        <li><span class="n">2</span><div><b>מקבלים במייל את כל החומרים</b> של התוכנית.</div></li>
+        <li><span class="n">3</span><div><b>שיחת התאמה בזום.</b> בודקים ביחד שזה מתאים, כולל הון ומסלול מימון.</div></li>
+        <li><span class="n">4</span><div><b>אם תאושרו, תקבלו קישור תשלום אישי</b> דרך Kajabi. הסכום לתשלום למשתתפי הוובינר המתקדם הוא 5,599$, אחרי זיכוי של 500$ ששילמתם.</div></li>
+      </ol>
+      <div class="hero-actions" style="margin-top:28px">
+        <a class="btn" href="#apply">הגשת מועמדות</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">מה קורה אחרי ההצטרפות: מאיתור עד סגירה</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><div><b>הסכם, קריטריונים והוכחת הון.</b> חותמים על הסכם השירות ועל קריטריוני העסקה שלכם בכתב, ומעבירים הוכחת הון (אם טרם הועברה בשיחה).</div></li>
+        <li><span class="n">2</span><div><b>מתחילה הספירה של 120 יום.</b> הספירה מתחילה רק אחרי שלושה דברים: התשלום, ההסכם עם הקריטריונים, והוכחת ההון.</div></li>
+        <li><span class="n">3</span><div><b>איתור וחיתום.</b> אנחנו מחפשים דרך Sonar והערוצים שלנו, ומכינים לכם חיתום כתוב לכל הזדמנות שעומדת בקריטריונים.</div></li>
+        <li><span class="n">4</span><div><b>מציגים לכם עסקה.</b> חבילה כתובה, שיחת הסבר, והחלטה שלכם. יש 5 ימי עסקים להשיב.</div></li>
+        <li><span class="n">5</span><div><b>הצעה וחוזה.</b> אנחנו מלווים אתכם בניסוח ההצעה, במשא ומתן ובחתימה על החוזה.</div></li>
+        <li><span class="n">6</span><div><b>בדיקות עד הסגירה.</b> בדיקת נכס, טייטל, שמאות ומימון, עם הצוות שלכם. אם עסקה נופלת בשלב הזה, ממשיכים לחפש.</div></li>
+        <li><span class="n">7</span><div><b>סגירה ושיפוץ.</b> ליווי עד הסגירה, ואחריה ליווי של תהליך השיפוץ.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">מה כלול</h2>
+      <div class="inc">
+        <article><h3>איתור דרך Sonar</h3><p>גישה לצינור הזדמנויות off-market שלנו, ולא רק למה שמוצג באתרי המכירה.</p></article>
+        <article><h3>חיתום כתוב</h3><p>לכל עסקה: שווי אחרי שיפוץ (ARV), עלות שיפוץ משוערת, עלויות מימון והחזקה, מחיר מקסימלי לקנייה, סיכונים ושאלות פתוחות.</p></article>
+        <article><h3>צוות בשטח</h3><p>ביקור בנכס, תיעוד, שיחה עם קבלן ובדיקות, כדי שלא תצטרכו להסתמך על תמונות מהמודעה.</p></article>
+        <article><h3>ליווי מהצעה עד סגירה</h3><p>ניסוח ההצעה, משא ומתן, תיאום עם חברת הטייטל והמלווה, ומעקב עד היום האחרון.</p></article>
+        <article><h3>ליווי שיפוץ</h3><p>חיבור לקבלן, עדכוני שטח, ומעקב אחר ההתקדמות וההוצאות.</p></article>
+        <article><h3>7 שיחות מנטורינג</h3><p>שיחות ליווי לאורך התהליך, מהקליטה ועד העבודה על העסקה.</p></article>
+        <article><h3>כלים</h3><p>מדריך המחשבונים, גיליון הנוסחאות החי והתבניות שלנו.</p></article>
+        <article><h3>בונוס: הקמת LLC</h3><p>הקמת LLC על שמכם, בלי עלות נוספת.</p></article>
+      </div>
+      <p class="pending">מקום שמור לתוספת שממתינה לאורי («וגם ה…»). לא למלא בלי אישור.</p>
+      <p class="note"><strong>מה לא כלול:</strong> דמי התוכנית לא כוללים תשלומים לצדדים שלישיים (ראו «מה אתם מביאים»).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">צוות העסקה</h2>
+      <p class="lede">לכל עסקה אנחנו מעמידים צוות שעבדנו איתו. אתם משלמים לכל נותן שירות ישירות. אנחנו לא עוברים באמצע, ולא מחזיקים כסף שלכם. ההחלטה על כל נותן שירות היא שלכם, ואתם רשאים לבחור נותן שירות אחר.</p>
+      <div class="team">
+        <article><b>מלווה hard money</b><span>מימון לרכישה ולשיפוץ.</span></article>
+        <article><b>חברת טייטל</b><span>בדיקת בעלות וניהול הסגירה.</span></article>
+        <article><b>צוות שיפוצים</b><span>קבלן וצוות שעבדנו איתם.</span></article>
+        <article><b>מתווך (listing agent)</b><span>לעסקאות שמוצגות דרך השוק.</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap fine">
+      <h2 class="h2">התחייבות 120 היום: בשפה פשוטה</h2>
+      <p class="lede"><strong>התחייבות:</strong> נציג לכם עסקה כשירה בתוך 120 יום. אם לא הצגנו, תקבלו בחזרה את מלוא דמי התוכנית.</p>
+      <p>זו התחייבות להחזר כספי על השירות. היא לא הבטחה שתרוויחו, לא הבטחה שהעסקה תיסגר, ולא הערכה של רווח עתידי.</p>
+      <h3>מה זו «עסקה כשירה»</h3>
+      <p>עסקה שעומדת בקריטריונים שחתמנו עליהם מראש: אזור, סוג עסקה (פליפ, BRRRR או נכס מניב), טווח מחירים, תקציב שיפוץ, והמחיר המקסימלי שמותר לשלם. לכל עסקה כזו אנחנו מכינים חיתום כתוב, והנכס זמין להגשת הצעה.</p>
+      <h3>כלל שתי העסקאות</h3>
+      <p>אם הצגנו לכם שתי עסקאות כשירות בכתב, ההתחייבות מולאה. זה נכון גם אם החלטתם לא לקחת אותן, וגם אם לא השבתם תוך 5 ימי עסקים. אז אין החזר, כי עשינו את מה שהתחייבנו לו. עסקה שאינה עומדת בקריטריונים החתומים לא נספרת.</p>
+      <h3>מתי מתחילים לספור</h3>
+      <p>120 הימים מתחילים רק אחרי: תשלום, הסכם חתום עם הקריטריונים, והוכחת הון. לא מתחילים לספור כשעדיין אין עם מה לקנות.</p>
+      <h3>אם עסקה נופלת באמצע</h3>
+      <p>אם לקחתם עסקה והיא נפלה בבדיקת הנכס, בטייטל או בשמאות, זה לא נחשב שהתחייבנו ומילאנו. ממשיכים לחפש. אם זה קורה לקראת סוף התקופה, יש הארכה של 30 יום.</p>
+      <h3>אם נפסק שיתוף הפעולה</h3>
+      <p>אם אתם מפסיקים להגיע לשיחות, לא מעבירים מסמכים או לא מגיבים לעסקאות, לא נשלול החזר בלי שנשלחה לכם קודם תזכורת בכתב.</p>
+      <h3>איך מבקשים החזר</h3>
+      <p>בקשה בכתב, בתוך 14 יום מתום תקופת ה־120 (או מתום ההארכה, אם ניתנה), אל כתובת יצירת הקשר שבתחתית העמוד. ההחזר הוא של דמי התוכנית בלבד, והוא אחד לכל משתתף.</p>
+      <h3>מה לא מוחזר</h3>
+      <p>תשלומים לצדדים שלישיים: EMD, מפקח, שמאות, טייטל, מלווה, נסיעות ותשלומים לנותני שירות. אלה הוצאות שאתם משלמים ישירות, ואינן חלק מדמי התוכנית.</p>
+      <h3>זכויותיכם לפי דין</h3>
+      <p>ההתחייבות הזו באה בנוסף לזכויות שיש לכם לפי חוק, כולל זכות ביטול של עסקה מרחוק במקרים שבהם היא חלה.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap plain">
+      <h2 class="h2">מה אתם מביאים: בגלוי ומראש</h2>
+      <ul>
+        <li><strong>הון עצמי של לפחות 50,000$.</strong> זה כ־30% מסך עלות הרכישה והשיפוץ.</li>
+        <li><strong>הוכחת הון.</strong> דפי חשבון או מכתב מהבנק, לפני שהספירה מתחילה.</li>
+        <li><strong>מימון או מזומן.</strong> את היתרה אפשר לממן דרך מלווה, או לשלם במזומן. אישור המימון מגיע מהמלווה, לא מאיתנו.</li>
+        <li><strong>עלויות צד שלישי</strong> ששילמתם ישירות: EMD (פיקדון רצינות בהצעה), מפקח, שמאות, טייטל, עלויות מלווה, נסיעות אם תחליטו לבקר, ותשלומים לנותני שירות (קבלן, מתווך וכו׳).</li>
+        <li><strong>זמן והחלטות.</strong> שיחות, מסמכים, ותשובה לכל עסקה בתוך 5 ימי עסקים.</li>
+      </ul>
+      <p>ביקור בארה״ב אינו תנאי לקבלת ההתחייבות.</p>
+      <div class="example">
+        <b>כ־167,000$</b>
+        <p>הון עצמי של 50,000$ הוא כ־30% מעסקה שסך עלות הרכישה והשיפוץ שלה כ־167,000$. זו דוגמה לגודל בלבד, לא הערכה של מכירה, רווח או תשואה.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">מקומות מוגבלים: עד 5 משתתפים</h2>
+      <p class="lede">אנחנו מלווים עד 5 לקוחות בו־זמנית. זו מגבלה אמיתית, לא טכניקה שיווקית: יש לנו שני שותפים בשטח, ועסקה שמלווים כמו שצריך דורשת נוכחות, ביקורים וזמן. כשכל המקומות תפוסים, נפתחת רשימת המתנה לסבב הבא.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#apply">הגשת מועמדות</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">עדויות</h2>
+      <p class="lede">מקום שמור. לא נוסיף המלצות בלי חומר אמיתי, הסכמה בכתב ואישור.</p>
+      <div class="slots">
+        <div class="slot">מקום שמור לעדות מאושרת</div>
+        <div class="slot">מקום שמור לעדות מאושרת</div>
+        <div class="slot">מקום שמור לעדות מאושרת</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="h2">שאלות נפוצות</h2>
+      <div style="margin-top:28px">
+        <details open>
+          <summary>האם הדף הזה פתוח לכולם?</summary>
+          <p>לא. המסלול מיועד למשתתפי הוובינר המתקדם בלבד.</p>
+        </details>
+        <details>
+          <summary>כמה זה עולה, ומה הזיכוי של 500$?</summary>
+          <p>מחיר התוכנית הוא 6,099$. משתתפי הוובינר המתקדם מקבלים זיכוי של 500$ ששילמו, כך שהסכום לתשלום הוא 5,599$. הזיכוי מופיע בקישור התשלום האישי, אחרי אישור בשיחת ההתאמה. אין רכישה ישירה בעמוד.</p>
+        </details>
+        <details>
+          <summary>מה זו «עסקה כשירה»?</summary>
+          <p>עסקה שעומדת בקריטריונים שחתמנו עליהם מראש: אזור, סוג עסקה, טווח מחירים, תקציב שיפוץ והמחיר המקסימלי. יש לה חיתום כתוב, והנכס זמין להגשת הצעה.</p>
+        </details>
+        <details>
+          <summary>מה אם אני לא רוצה את העסקה שהצגתם?</summary>
+          <p>ההחלטה שלכם. אם עסקה כשירה לא מתאימה לכם, תאמרו לנו. אחרי שתי עסקאות כשירות שהוצגו בכתב, ההתחייבות מולאה, גם אם בחרתם לא לקחת אותן, וגם אם לא הגבתם תוך 5 ימי עסקים. אם עסקה לא עמדה בקריטריונים החתומים, היא לא נספרת.</p>
+        </details>
+        <details>
+          <summary>מה אם העסקה נופלת בבדיקה, בטייטל או בשמאות?</summary>
+          <p>אנחנו ממשיכים לחפש. אם זה קורה לקראת סוף 120 הימים, יש הארכה של 30 יום.</p>
+        </details>
+        <details>
+          <summary>האם אצטרך להגיע לארה״ב?</summary>
+          <p>לא כתנאי. יש לנו צוות בשטח. אם תרצו לבקר, תוכלו, ועלויות הנסיעה הן עליכם.</p>
+        </details>
+        <details>
+          <summary>כמה כסף אני צריך?</summary>
+          <p>לפחות 50,000$ הון עצמי מוכח, שהם כ־30% מסך עלות הרכישה והשיפוץ. בדוגמה: עסקה בהיקף של כ־167,000$ כוללת רכישה ושיפוץ.</p>
+        </details>
+        <details>
+          <summary>מה קורה אם אין לי מימון?</summary>
+          <p>הוכחת הון ומסלול מימון (או מזומן) הם תנאי להתחלת הספירה. אם אין, הספירה לא מתחילה. אישור הלוואה, אם תבחרו לממן, הוא החלטת המלווה.</p>
+        </details>
+        <details>
+          <summary>האם זה אומר שארוויח?</summary>
+          <p>לא. אנחנו מתחייבים להצגת עסקה כשירה או להחזר דמי התוכנית. אנחנו לא מתחייבים לרווח, לתשואה או שהעסקה תיסגר, ובכל עסקת נדל״ן יש סיכון.</p>
+        </details>
+        <details>
+          <summary>האם אני משקיע אצלכם, או חולק רווחים איתכם?</summary>
+          <p>לא. אין חלוקת רווחים ואין הצטרפות לעסקה שלנו. אתם קונים נכס בשם שלכם, ואנחנו נותנים שירות בתשלום קבוע.</p>
+        </details>
+        <details>
+          <summary>למה רק 5 משתתפים?</summary>
+          <p>כי יש שני שותפים בשטח, ועסקה מלווה כמו שצריך דורשת זמן ונוכחות.</p>
+        </details>
+        <details>
+          <summary>איך מקבלים החזר, ומה מוחזר?</summary>
+          <p>בקשה בכתב בתוך 14 יום מתום התקופה. מוחזרים דמי התוכנית בלבד. EMD, מפקח, שמאות, טייטל, מלווה, נסיעות ותשלומים לנותני שירות אינם מוחזרים.</p>
+        </details>
+        <details>
+          <summary>האם זה ייעוץ השקעות?</summary>
+          <p>לא. זה שירות ליווי ואיתור. ההחלטות שלכם, ומומלץ להתייעץ עם עורך דין ויועץ מס משלכם.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="wrap">
+      <h2 class="h2">הגשת מועמדות</h2>
+      <p class="lede">מלאו מועמדות, ונחזור אליכם לשיחת התאמה בזום. אם תאושרו, תקבלו קישור תשלום אישי. אין רכישה ישירה בעמוד זה.</p>
+      <!-- FORM: static placeholder. Wire action to a Kajabi form after approval. Do not point this at a checkout. Offer 2151439912 is the $249 course, not the $6,099 program. -->
+      <p class="form-note">הטופס עדיין לא מחובר ל־Kajabi. אחרי האישור נחבר אותו לטופס מועמדות (לא לקופה). השליחה בתצוגה זו לא נשלחת לשום מקום.</p>
+      <form id="apply-form" action="{{KAJABI_FORM_ACTION}}" method="post" dir="rtl">
+        <label for="full_name">שם מלא</label>
+        <input id="full_name" name="full_name" type="text" required autocomplete="name">
+
+        <label for="email">אימייל</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="phone">טלפון (WhatsApp)</label>
+        <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+
+        <label for="equity">הון עצמי זמין</label>
+        <select id="equity" name="equity" required>
+          <option value="" disabled selected>בחרו טווח</option>
+          <option value="under-50k">פחות מ־50,000$</option>
+          <option value="50-100k">50–100 אלף$</option>
+          <option value="100-250k">100–250 אלף$</option>
+          <option value="over-250k">מעל 250 אלף$</option>
+        </select>
+
+        <label for="deal_type">סוג עסקה מועדף</label>
+        <select id="deal_type" name="deal_type" required>
+          <option value="" disabled selected>בחרו סוג</option>
+          <option value="flip">פליפ</option>
+          <option value="brrrr">BRRRR</option>
+          <option value="rental">נכס מניב</option>
+          <option value="unsure">לא בטוח</option>
+        </select>
+
+        <label for="webinar">האם השתתפת בוובינר המתקדם</label>
+        <select id="webinar" name="advanced_webinar" required>
+          <option value="" disabled selected>בחרו</option>
+          <option value="yes">כן</option>
+          <option value="no">לא</option>
+        </select>
+
+        <label for="start">מתי תרצה להתחיל</label>
+        <select id="start" name="start_timing" required>
+          <option value="" disabled selected>בחרו מועד</option>
+          <option value="asap">בהקדם האפשרי</option>
+          <option value="month">בחודש הקרוב</option>
+          <option value="2-3-months">בעוד 2–3 חודשים</option>
+          <option value="unsure">עדיין לא בטוח</option>
+        </select>
+
+        <label for="question">שאלה חופשית</label>
+        <textarea id="question" name="question" rows="4"></textarea>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">הגשת מועמדות</button>
+        </div>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p class="fsig">זוגלובק קפיטל<span>הון שעובד</span></p>
+      <p class="legal">הדף הזה מציג שירות ליווי ולימוד. הוא אינו הצעה להשקעה, אינו הצעה לרכישת ניירות ערך, ואינו ייעוץ השקעות, מס או משפט. אין בו הבטחה לרווח, לתשואה או להצלחת עסקה, ותוצאות משתנות מלקוח ללקוח. ההתחייבות המתוארת היא התחייבות להחזר דמי התוכנית בתנאים הכתובים בהסכם, ובמקרה של סתירה ההסכם גובר. השירות ניתן על ידי Go Beyond Media LLC.</p>
+      <a class="mail" href="mailto:uri@soglowekcapital.com">uri@soglowekcapital.com</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('apply-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var status = document.getElementById('form-status');
+      status.className = 'form-status ok';
+      status.textContent = 'הטופס יחובר ל־Kajabi לאחר אישור. המועמדות לא נשלחה.';
+    });
+  </script>
+</body>
+</html>
