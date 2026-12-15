@@ -167,6 +167,14 @@ h2{font-size:clamp(1.9rem,4vw,3.2rem);line-height:1.12;font-weight:800;letter-sp
 .tl .big{direction:ltr;text-align:center;margin-bottom:.8rem;font-size:2.1rem;font-weight:800;line-height:1}
 .tl .big small{font-size:.9rem;font-weight:400;color:var(--mute)}
 
+/* vis 3: monthly income bars */
+.gb{width:84%;height:80%;display:flex;flex-direction:column}
+.gb .bars{flex:1;display:flex;align-items:flex-end;gap:.5rem}
+.gb i{flex:1;height:0;border-radius:.5rem .5rem .2rem .2rem;background:rgba(255,255,255,.2);transition:height 1.5s var(--e)}
+.gb i:nth-child(2){transition-delay:.15s}.gb i:nth-child(3){transition-delay:.3s}.gb i:nth-child(4){transition-delay:.45s}.gb i:nth-child(5){transition-delay:.6s}.gb i:nth-child(6){transition-delay:.75s}
+.gb i.k{background:linear-gradient(180deg,var(--lime),var(--lime2))}
+.in .gb i{height:var(--h)}
+.gb .cap{display:flex;justify-content:space-between;font-size:.72rem;color:var(--mute);margin-top:.5rem}
 /* vis 4: sparkline */
 .spark{width:88%;height:80%}
 .spark .ln{fill:none;stroke:var(--lime);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s var(--e) .3s}
@@ -301,7 +309,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
         <span class="l"><span style="--i:1">מנדל״ן בארה״ב</span></span>
         <span class="l"><span style="--i:2"><em>מבלי לעלות על מטוס</em></span></span>
       </h1>
-      <p class="lede fadein" style="--d:.6s">בלי לטוס, בלי אנגלית מושלמת ובלי להתעסק עם דיירים. בוובינר לייב אני מראה איך בודקים נכס בפלורידה כמו שצריך כשאתם לא בשטח, איך מזהים עסקה טובה, ואילו טעויות לא לעשות לפני שחותמים.</p>
+      <p class="lede fadein" style="--d:.6s">בלי לטוס, בלי אנגלית מושלמת ובלי להתעסק עם דיירים. בוובינר לייב אני מראה איך בודקים נכס בפלורידה כמו שצריך כשאתם לא בשטח, איך מזהים עסקה טובה, איך בונים פורטפוליו שמכניס כסף כל חודש, ואילו טעויות לא לעשות לפני שחותמים.</p>
       <div class="hero-cta fadein" style="--d:.8s">
         <a class="btn big reg" href="#">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
         <div class="when">חינם · <strong>לייב אונליין</strong> · כשעה</div>
@@ -370,13 +378,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
         <p>לא מחפשים באתרים כמו כולם. אני אראה איך Sonar, התוכנה שבנינו, מוצאת בתים מתחת למחיר השוק, ולמה רובם נפסלים.</p>
       </article>
       <article class="lc gl" data-rv style="--d:.05s">
-        <div class="vis"><div class="tl">
-          <div class="big num">~45 <small>יום</small></div>
-          <div class="track"><div class="fill"></div></div>
-          <div class="marks"><span>חתימה</span><span>הריסה</span><span>שיפוץ</span><span>מוכן</span></div>
+        <div class="vis"><div class="gb">
+          <div class="bars"><i style="--h:14%"></i><i style="--h:24%"></i><i style="--h:36%"></i><i style="--h:50%"></i><i style="--h:68%"></i><i class="k" style="--h:90%"></i></div>
+          <div class="cap"><span>נכס 1</span><span>הכנסה חודשית</span><span>נכס 6</span></div>
         </div></div>
-        <h3><i>03</i>ממה בעצם מרוויחים?</h3>
-        <p>שכר דירה, עליית ערך ומה ההבדל ביניהם, מתי ואיך הכסף חוזר אליכם, ולמה כל יום שבית עומד ריק עולה כסף.</p>
+        <h3><i>03</i>איך בונים פורטפוליו שמכניס כסף כל חודש</h3>
+        <p>איך עוברים מנכס אחד לפורטפוליו: שכר דירה, עליית ערך ומה ההבדל ביניהם, ואיך כל נכס נוסף מגדיל את ההכנסה החודשית.</p>
       </article>
       <article class="lc gl" data-rv style="--d:.15s">
         <div class="vis">
@@ -448,7 +455,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     <div class="steps">
       <div class="step" style="--i:0" data-rv><b>01</b><h4>למה ארה״ב</h4><p>למה נדל״ן ולא בורסה או פיקדון, ולמה דווקא שם.</p></div>
       <div class="step" style="--i:1" data-rv><b>02</b><h4>בדיקה מרחוק</h4><p>מסמכים, מספרים ואנשים סביב העסקה.</p></div>
-      <div class="step" style="--i:2" data-rv><b>03</b><h4>עסקה וסיכון</h4><p>איך מזהים עסקה, מימון למשקיע זר, ומה אם משהו משתבש.</p></div>
+      <div class="step" style="--i:2" data-rv><b>03</b><h4>עסקה ופורטפוליו</h4><p>איך מזהים עסקה, ואיך בונים מנכס אחד הכנסה חודשית.</p></div>
       <div class="step" style="--i:3" data-rv><b>04</b><h4>שאלות ותשובות</h4><p>שואלים אותי הכל, בלייב.</p></div>
     </div>
   </div>
