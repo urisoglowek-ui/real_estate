@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>וובינר חינם · נדל״ן בארה״ב בלי לעלות על מטוס | Soglowek Capital</title>
+<meta name="description" content="וובינר לייב חינם עם אורי זוגלובק: איך להרוויח כסף מנדל״ן בארה״ב מבלי לעלות על מטוס. חמישי 24.12 ב-19:00.">
+<meta property="og:title" content="איך להרוויח כסף מנדל״ן בארה״ב מבלי לעלות על מטוס">
+<meta property="og:description" content="וובינר לייב חינם · חמישי 24.12 · 19:00">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#020829">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#020829; --bg2:#06103f; --card:rgba(18,36,140,.38);
+  --line:rgba(255,255,255,.10); --ink:#fff; --mute:rgba(255,255,255,.66); --dim:rgba(255,255,255,.22);
+  --lime:#c6ef52; --lime2:#9fd13a; --blue:#1838c8; --red:#ff3b47;
+  --e:cubic-bezier(.16,1,.3,1); --g:clamp(1rem,4vw,2.5rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:Heebo,system-ui,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,100%);margin-inline:auto;padding-inline:var(--g)}
+.num{font-family:Inter,Heebo,sans-serif;font-feature-settings:"tnum";letter-spacing:-.02em}
+.lime{color:var(--lime)}
+
+/* background: aurora + dot grid */
+.aur{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aur i{position:absolute;border-radius:50%;filter:blur(5.5rem);animation:drift 18s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:44rem;height:44rem;background:#1230b8;opacity:.55;top:-14rem;inset-inline-start:-12rem}
+.aur i:nth-child(2){width:36rem;height:36rem;background:#0b1f8a;opacity:.7;top:30%;inset-inline-end:-12rem;animation-duration:23s;animation-delay:-7s}
+.aur i:nth-child(3){width:28rem;height:28rem;background:var(--lime);opacity:.11;bottom:-14rem;inset-inline-start:35%;animation-duration:27s;animation-delay:-12s}
+@keyframes drift{to{transform:translate(4rem,3rem) scale(1.14)}}
+.dots{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 60%,#000 100%)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;padding:1.1rem 0;transition:background .35s,padding .35s,border-color .35s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(2,8,41,.72);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);border-color:var(--line);padding:.6rem 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:.06em;font-family:Inter,sans-serif;font-size:.95rem}
+.brand img{height:2.1rem;width:auto}
+.brand small{display:block;font-weight:400;letter-spacing:.2em;font-size:.62rem;color:var(--mute)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;height:3.4rem;padding:0 1.8rem;border-radius:999px;font-weight:700;font-size:1.05rem;color:#06103f;background:linear-gradient(100deg,var(--lime2),var(--lime));box-shadow:0 .8rem 2.4rem -.8rem rgba(198,239,82,.55);transition:transform .4s var(--e),box-shadow .4s;position:relative;overflow:hidden;white-space:nowrap}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(120%);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(120%)}100%{transform:translateX(-120%)}}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 1.2rem 3rem -.8rem rgba(198,239,82,.7)}
+.btn svg{width:1.1rem;height:1.1rem;transition:transform .4s var(--e)}
+.btn:hover svg{transform:translateX(-4px)}
+.btn.sm{height:2.6rem;padding:0 1.2rem;font-size:.92rem}
+.btn.big{height:4rem;font-size:1.2rem;padding:0 2.4rem}
+
+/* LIVE badge */
+.live{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem 1rem .45rem 1.1rem;border-radius:999px;background:rgba(255,59,71,.12);border:1px solid rgba(255,59,71,.45);font-weight:600;font-size:.92rem}
+.live b{font-family:Inter,sans-serif;letter-spacing:.08em;color:#ff6a73}
+.pulse{position:relative;width:.6rem;height:.6rem;border-radius:50%;background:var(--red)}
+.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--red);animation:ping 1.6s ease-out infinite}
+@keyframes ping{to{transform:scale(2.8);opacity:0}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:7.5rem 0 4rem;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
+h1{font-size:clamp(2.2rem,4.3vw,4rem);line-height:1.08;font-weight:800;letter-spacing:-.01em;margin:1.4rem 0 1.2rem}
+h1 .l{display:block;overflow:hidden;padding-bottom:.08em}
+h1 .l span{display:inline-block;animation:rise 1.1s var(--e) both;animation-delay:calc(.15s + var(--i)*.12s)}
+h1 em{font-style:normal;color:var(--lime)}
+@keyframes rise{from{transform:translateY(110%);opacity:0}}
+.lede{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--mute);max-width:34rem;font-weight:300}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem;margin-top:2rem}
+.when{display:flex;align-items:center;gap:.6rem;color:var(--mute);font-size:.95rem}
+.when strong{color:#fff;font-weight:600}
+.cd{display:flex;gap:.6rem;margin-top:2.2rem}
+.cd div{min-width:4.6rem;padding:.7rem .5rem;border-radius:1rem;text-align:center;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px)}
+.cd b{display:block;font-size:1.9rem;line-height:1;font-weight:800}
+.cd span{font-size:.75rem;color:var(--mute)}
+.fadein{animation:fin 1.2s var(--e) both;animation-delay:var(--d,0s)}
+@keyframes fin{from{opacity:0;transform:translateY(1.5rem)}}
+
+.ph{position:relative;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{translate:0 -1rem}}
+.ph .frame{border-radius:1.8rem;overflow:hidden;border:1px solid var(--line);box-shadow:0 2rem 5rem -1.5rem rgba(0,0,0,.7),0 0 0 1px rgba(198,239,82,.08);animation:zoomin 1.6s var(--e) .3s both}
+@keyframes zoomin{from{opacity:0;filter:blur(14px);transform:scale(1.06)}}
+.ph img{width:100%;aspect-ratio:.9;object-fit:cover;object-position:18% 30%}
+.chip{position:absolute;display:flex;align-items:center;gap:.8rem;padding:.8rem 1.1rem;border-radius:1.1rem;background:rgba(8,20,90,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 1rem 2.5rem -.8rem rgba(0,0,0,.6);animation:pop 1s var(--e) both}
+.chip b{direction:ltr;font-size:1.9rem;line-height:1;font-weight:800;color:var(--lime)}
+.chip span{font-size:.85rem;line-height:1.3;color:var(--mute)}
+.chip.c1{bottom:-1.4rem;inset-inline-end:-1rem;animation-delay:1.1s}
+.chip.c2{top:1.2rem;inset-inline-start:-1.4rem;animation-delay:1.4s}
+@keyframes pop{from{opacity:0;transform:scale(.6) translateY(1rem)}}
+.scrollcue{position:absolute;bottom:1.6rem;inset-inline:0;margin:auto;width:1.6rem;height:2.6rem;border:1.5px solid var(--dim);border-radius:1rem}
+.scrollcue::after{content:"";position:absolute;top:.45rem;left:50%;width:4px;height:.5rem;margin-left:-2px;border-radius:2px;background:var(--lime);animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{60%{transform:translateY(.8rem);opacity:0}100%{opacity:0}}
+
+/* sections */
+.sec{padding:clamp(5rem,11vw,9rem) 0;position:relative}
+.kick{display:inline-flex;align-items:center;gap:.5rem;color:var(--lime);font-weight:600;font-size:.9rem;letter-spacing:.04em;margin-bottom:1rem}
+.kick::before{content:"";width:1.6rem;height:2px;background:var(--lime);border-radius:2px}
+h2{font-size:clamp(1.9rem,4vw,3.2rem);line-height:1.12;font-weight:800;letter-spacing:-.01em;max-width:46rem}
+.sub{color:var(--mute);font-size:1.1rem;max-width:40rem;margin-top:1rem;font-weight:300}
+
+/* reveal */
+.rv-on [data-rv]{opacity:0;transform:translateY(2rem) scale(.985);transition:opacity 1s var(--e),transform 1.1s var(--e);transition-delay:var(--d,0s)}
+.rv-on [data-rv].in{opacity:1;transform:none}
+
+/* scroll-lit statement */
+.st{min-height:150vh}
+.st .pin{position:sticky;top:0;min-height:100vh;display:flex;align-items:center}
+.st p{font-size:clamp(1.6rem,3.6vw,2.9rem);line-height:1.35;font-weight:700;max-width:56rem}
+.st .w{color:rgba(255,255,255,.14);transition:color .35s}
+.st .w.on{color:#fff}
+.st .w.hl.on{color:var(--lime)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.stat{padding:1.8rem 1.6rem;border-radius:1.5rem;background:linear-gradient(165deg,rgba(24,56,200,.42),rgba(4,13,70,.5) 75%);border:1px solid var(--line);position:relative;overflow:hidden}
+.stat b{direction:ltr;text-align:right;display:block;font-size:clamp(2.8rem,5.5vw,4.2rem);line-height:1;font-weight:800}
+.stat p{color:var(--mute);margin-top:.7rem;font-size:1rem}
+.stat .bar{position:absolute;bottom:0;inset-inline-start:0;height:3px;width:0;background:linear-gradient(90deg,var(--lime),transparent);transition:width 1.6s var(--e) .3s}
+.stat.in .bar{width:100%}
+
+/* glass cards with cursor glow */
+.gl{position:relative;isolation:isolate}
+.gl::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(18rem circle at var(--mx,50%) var(--my,0%),rgba(140,170,255,.22),transparent 62%);opacity:0;transition:opacity .4s;z-index:-1}
+.gl:hover::after{opacity:1}
+
+.learn{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;margin-top:3rem}
+.lc{padding:1.8rem;border-radius:1.6rem;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:border-color .4s,transform .6s var(--e);min-height:22rem;display:flex;flex-direction:column}
+.lc:hover{border-color:rgba(198,239,82,.35);transform:translateY(-4px)}
+.lc .vis{height:10.5rem;border-radius:1.1rem;background:rgba(2,8,41,.55);border:1px solid var(--line);margin-bottom:1.4rem;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.lc h3{font-size:1.35rem;font-weight:700;margin-bottom:.4rem;display:flex;gap:.6rem;align-items:baseline}
+.lc h3 i{font-style:normal;font-family:Inter,sans-serif;font-size:.85rem;color:var(--lime);font-weight:600}
+.lc p{color:var(--mute);font-size:1rem}
+
+/* vis 1: capital stack */
+.stack{width:86%;display:flex;flex-direction:column;gap:.35rem}
+.stack div{border-radius:.6rem;padding:.35rem .8rem;font-size:.78rem;font-weight:600;display:flex;justify-content:space-between;gap:.6rem;white-space:nowrap;transform:scaleX(0);transform-origin:right;transition:transform 1.1s var(--e)}
+.stack .s1{background:rgba(24,56,200,.85);height:3.6rem;align-items:flex-end}
+.stack .s2{background:rgba(120,150,255,.35);height:2.1rem;align-items:center;transition-delay:.25s}
+.stack .s3{background:var(--lime);color:#06103f;height:1.7rem;align-items:center;transition-delay:.5s}
+.in .stack div{transform:none}
+
+/* vis 2: sonar radar */
+.radar{width:8.6rem;height:8.6rem;border-radius:50%;position:relative;background:radial-gradient(circle,transparent 32%,rgba(198,239,82,.12) 33%,transparent 34%,transparent 64%,rgba(198,239,82,.12) 65%,transparent 66%),rgba(198,239,82,.03);border:1px solid rgba(198,239,82,.3)}
+.radar::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(198,239,82,.45),transparent 22%);animation:sweep 3.2s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.radar i{position:absolute;width:.45rem;height:.45rem;border-radius:50%;background:rgba(255,255,255,.35);animation:blip 3.2s ease-in-out infinite}
+.radar i.k{background:var(--lime);box-shadow:0 0 .8rem var(--lime)}
+@keyframes blip{0%,100%{opacity:.25;transform:scale(.8)}12%{opacity:1;transform:scale(1.4)}40%{opacity:.6;transform:scale(1)}}
+.vis.rd{justify-content:flex-end;padding-inline-end:1.6rem}.funnel{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:1.4rem;text-align:right;font-size:.78rem;color:var(--mute);text-align:left;line-height:1.35}
+.funnel b{color:#fff;font-size:1rem}
+.funnel b.lime{color:var(--lime)}
+
+/* vis 3: 45-day timeline */
+.tl{width:84%}
+.tl .track{height:.55rem;border-radius:1rem;background:rgba(255,255,255,.1);overflow:hidden}
+.tl .fill{height:100%;width:0;border-radius:1rem;background:linear-gradient(270deg,var(--lime2),var(--lime));transition:width 2.4s var(--e) .3s}
+.in .tl .fill{width:100%}
+.tl .marks{display:flex;justify-content:space-between;margin-top:.8rem;font-size:.74rem;color:var(--mute)}
+.tl .marks span{opacity:0;transform:translateY(.4rem);transition:all .6s var(--e)}
+.in .tl .marks span{opacity:1;transform:none}
+.in .tl .marks span:nth-child(2){transition-delay:.9s}.in .tl .marks span:nth-child(3){transition-delay:1.5s}.in .tl .marks span:nth-child(4){transition-delay:2.2s}
+.tl .big{direction:ltr;text-align:center;margin-bottom:.8rem;font-size:2.1rem;font-weight:800;line-height:1}
+.tl .big small{font-size:.9rem;font-weight:400;color:var(--mute)}
+
+/* vis 4: sparkline */
+.spark{width:88%;height:80%}
+.spark .ln{fill:none;stroke:var(--lime);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s var(--e) .3s}
+.spark .ar{opacity:0;transition:opacity 1.4s 1s}
+.spark .base{stroke:rgba(255,255,255,.25);stroke-width:1.5;stroke-dasharray:4 5}
+.sl{position:absolute;font-size:.75rem;color:var(--mute);opacity:0;transition:opacity 1s 1.6s}.sl.a{bottom:.6rem;right:1rem}.sl.b{top:.6rem;left:1rem;color:var(--lime)}.in .sl{opacity:1}
+.in .spark .ln{stroke-dashoffset:0}.in .spark .ar{opacity:1}
+
+/* interlude old vs new */
+.inter{padding:6rem 0 2rem;text-align:center}
+.inter h2{margin-inline:auto;max-width:none}
+.tog{display:inline-flex;align-items:center;gap:1rem;margin-top:1.6rem;font-weight:600;color:var(--mute)}
+.tog .sw{width:6rem;height:2.6rem;border-radius:2rem;padding:.3rem;background:rgba(255,255,255,.12);animation:togb 4.5s ease-in-out infinite}
+.tog .sw i{display:block;width:2rem;height:2rem;border-radius:50%;background:#fff;animation:tog 4.5s ease-in-out infinite;box-shadow:0 .3rem .8rem rgba(0,0,0,.4)}
+@keyframes tog{0%,20%{transform:translateX(0)}45%,90%{transform:translateX(-3.4rem)}100%{transform:translateX(0)}}
+@keyframes togb{0%,20%{background:rgba(255,255,255,.12)}45%,90%{background:#8db82f}100%{background:rgba(255,255,255,.12)}}
+.vs{display:grid;gap:.8rem;margin-top:3rem}
+.vs .row{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:stretch}
+.vs .old,.vs .new{padding:1.2rem 1.4rem;border-radius:1.2rem;font-size:1.05rem}
+.vs .old{background:rgba(255,255,255,.04);border:1px solid var(--line);color:rgba(255,255,255,.5);text-decoration:line-through;text-decoration-color:rgba(255,59,71,.6);text-decoration-thickness:2px}
+.vs .new{background:linear-gradient(165deg,rgba(24,56,200,.5),rgba(4,13,70,.55));border:1px solid rgba(198,239,82,.25);font-weight:500}
+.vs .new b{color:var(--lime)}
+.vs .ar{display:flex;align-items:center;color:var(--lime);font-size:1.4rem}
+.vs .hd{font-size:.85rem;color:var(--mute);letter-spacing:.06em;text-align:center}
+
+/* marquee */
+.mq{overflow:hidden;display:flex;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);margin-top:1rem}
+.mq ul{display:flex;gap:.9rem;padding-inline-end:.9rem;list-style:none;flex:0 0 auto;animation:mq var(--t,60s) linear infinite}
+.mq.rev ul{animation-direction:reverse}
+.mq li{width:11rem;aspect-ratio:9/14;border-radius:1.1rem;overflow:hidden;border:1px solid var(--line);flex:0 0 auto}
+.mq li img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--e)}
+.mq li:hover img{transform:scale(1.06)}
+.mq:hover ul{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(100%)}}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+.about .ph img{aspect-ratio:1;object-position:22% 30%}
+.about .facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.about .facts span{padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:.92rem}
+.about .facts b{color:var(--lime)}
+.about p{color:var(--mute);font-size:1.08rem;margin-top:1rem;max-width:36rem}
+
+/* steps (what happens live) */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;counter-reset:s}
+.step{padding:1.5rem;border-radius:1.3rem;border:1px solid var(--line);background:rgba(255,255,255,.03);position:relative;animation:stepglow 8s ease-in-out infinite;animation-delay:calc(var(--i)*2s)}
+@keyframes stepglow{0%,22%{background:rgba(198,239,82,.13);border-color:rgba(198,239,82,.45)}30%,100%{background:rgba(255,255,255,.03);border-color:var(--line)}}
+.step b{font-family:Inter,sans-serif;color:var(--lime);font-size:.85rem}
+.step h4{font-size:1.12rem;margin:.5rem 0 .3rem}
+.step p{color:var(--mute);font-size:.95rem}
+
+/* event ticket */
+.ticket{display:grid;grid-template-columns:1.2fr .8fr;border-radius:2rem;overflow:hidden;border:1px solid rgba(198,239,82,.3);background:linear-gradient(140deg,rgba(24,56,200,.55),rgba(4,13,70,.7));box-shadow:0 2rem 5rem -2rem rgba(0,0,0,.7)}
+.ticket .l{padding:clamp(1.6rem,4vw,3rem)}
+.ticket .r{padding:clamp(1.6rem,4vw,3rem);border-inline-start:2px dashed rgba(255,255,255,.18);display:flex;flex-direction:column;justify-content:center;gap:1rem;background:rgba(2,8,41,.35);text-align:center;align-items:center}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.4rem;margin-top:1.6rem;font-size:1.08rem}
+.ticket dt{color:var(--mute)}
+.ticket dd{font-weight:600}
+.ticket .cd{margin-top:0;justify-content:center}
+.ticket .cd div{min-width:3.9rem}
+.ticket .cd b{font-size:1.6rem}
+
+/* faq */
+.faq{max-width:52rem;margin-top:2.5rem;display:grid;gap:.7rem}
+.faq details{border:1px solid var(--line);border-radius:1.1rem;background:rgba(255,255,255,.03);transition:background .3s,border-color .3s}
+.faq details[open]{background:rgba(24,56,200,.22);border-color:rgba(198,239,82,.25)}
+.faq summary{list-style:none;cursor:pointer;padding:1.15rem 1.4rem;font-weight:600;font-size:1.08rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:Inter,sans-serif;font-size:1.5rem;font-weight:400;color:var(--lime);transition:transform .4s var(--e)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.4rem 1.2rem;color:var(--mute)}
+
+/* final */
+.fin{text-align:center;padding:clamp(6rem,14vw,11rem) 0}
+.fin h2{margin-inline:auto;font-size:clamp(2.2rem,5.6vw,4.6rem)}
+.fin .sub{margin-inline:auto}
+.fin .btn{margin-top:2.4rem}
+footer{border-top:1px solid var(--line);padding:2rem 0 6rem;color:rgba(255,255,255,.42);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* mobile floating CTA */
+.fab{position:fixed;inset-inline:1rem;bottom:1rem;z-index:55;display:none;transform:translateY(160%);transition:transform .6s var(--e);box-shadow:0 1rem 2.5rem -.5rem rgba(0,0,0,.6)}
+.fab.show{transform:none}
+
+@media (max-width:900px){
+  .hero .wrap,.about,.ticket{grid-template-columns:1fr}
+  .hero{padding-top:6.5rem}
+  .ph{max-width:34rem}
+  .learn,.steps{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .ticket .r{border-inline-start:0;border-top:2px dashed rgba(255,255,255,.18)}
+  .fab{display:flex}
+  .nav .btn.sm{display:none}
+}
+@media (max-width:620px){
+  .learn,.steps{grid-template-columns:1fr}
+  .vs .row{grid-template-columns:1fr;gap:.4rem}
+  .vs .ar{justify-content:center;transform:rotate(-90deg)}
+  .vs .hd{display:none}
+  .cd div{min-width:0;flex:1}
+  .chip.c2{inset-inline-start:.6rem}.chip.c1{inset-inline-end:.6rem}
+  .stats{gap:.7rem}.stat{padding:1.3rem 1.1rem}
+  .mq li{width:8.5rem}
+  .btn.big{height:3.6rem;font-size:1.05rem;padding:0 1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv-on [data-rv]{opacity:1;transform:none}
+  .st .w{color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="aur" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="dots" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="assets/logo.png" alt=""><span>SOGLOWEK<small>CAPITAL</small></span></a>
+    <a class="btn sm reg" href="#">שריינו מקום</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="live fadein" style="--d:.05s"><span class="pulse"></span><b>LIVE</b> · וובינר חינם · חמישי 24.12 · 19:00</div>
+      <h1>
+        <span class="l"><span style="--i:0">איך להרוויח כסף</span></span>
+        <span class="l"><span style="--i:1">מנדל״ן בארה״ב</span></span>
+        <span class="l"><span style="--i:2"><em>מבלי לעלות על מטוס</em></span></span>
+      </h1>
+      <p class="lede fadein" style="--d:.6s">בלי לטוס, בלי אנגלית מושלמת ובלי להתעסק עם דיירים. בוובינר לייב אני מראה איך בודקים נכס בפלורידה כמו שצריך כשאתם לא בשטח, איך מזהים עסקה טובה, ואילו טעויות לא לעשות לפני שחותמים.</p>
+      <div class="hero-cta fadein" style="--d:.8s">
+        <a class="btn big reg" href="#">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+        <div class="when">חינם · <strong>לייב אונליין</strong> · כשעה</div>
+      </div>
+      <div class="cd fadein" style="--d:1s" data-cd>
+        <div><b class="num" data-u="d">0</b><span>ימים</span></div>
+        <div><b class="num" data-u="h">0</b><span>שעות</span></div>
+        <div><b class="num" data-u="m">0</b><span>דקות</span></div>
+        <div><b class="num" data-u="s">0</b><span>שניות</span></div>
+      </div>
+    </div>
+    <div class="ph">
+      <div class="frame"><img src="assets/hero.jpg" alt="אורי זוגלובק מול מפת פלורידה"></div>
+      <div class="chip c1"><b class="num">~10</b><span>נכסים בחודש<br>בממוצע</span></div>
+      <div class="chip c2"><b class="num">35+</b><span>פליפים<br>בפלורידה</span></div>
+    </div>
+  </div>
+  <div class="scrollcue" aria-hidden="true"></div>
+</section>
+
+<!-- SCROLL-LIT STATEMENT -->
+<section class="st" id="st">
+  <div class="pin"><div class="wrap">
+    <div class="kick">למה הוובינר הזה</div>
+    <p data-words>רוב האנשים בטוחים שכדי להשקיע בנדל״ן בארה״ב צריך לטוס לשם, לדבר אנגלית מושלמת ולרדוף אחרי דיירים. אז לא. [אפשר לבדוק נכס בפלורידה כמו שצריך, בלי להיות בשטח.] מה שכן צריך: לדעת מה לבקש, מה לבדוק, ועל מי לסמוך. [בחמישי אני מראה בדיוק איך.]</p>
+  </div></div>
+</section>
+
+<!-- STATS -->
+<section class="sec" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="kick" data-rv>המספרים מהשטח</div>
+    <h2 data-rv style="--d:.1s">לא תיאוריה. ככה זה נראה אצלנו בשטח.</h2>
+    <div class="stats">
+      <div class="stat" data-rv style="--d:.05s"><b class="num lime" data-count="10" data-pre="~">0</b><p>נכסים בחודש, בממוצע, אורי ושותפיו</p><span class="bar"></span></div>
+      <div class="stat" data-rv style="--d:.15s"><b class="num" data-count="35" data-suf="+">0</b><p>פליפים שהשלמנו בפלורידה</p><span class="bar"></span></div>
+      <div class="stat" data-rv style="--d:.25s"><b class="num" data-count="60">0</b><p>אנשי צוות משלנו, בלי קבלני משנה</p><span class="bar"></span></div>
+      <div class="stat" data-rv style="--d:.05s"><b class="num" data-count="45" data-pre="~">0</b><p>ימים בממוצע מחתימה ועד סוף שיפוץ</p><span class="bar"></span></div>
+      <div class="stat" data-rv style="--d:.15s"><b class="num" data-count="150">0</b><p>לידים בחודש מתוכנת Sonar שלנו</p><span class="bar"></span></div>
+      <div class="stat" data-rv style="--d:.25s"><b class="num lime" data-count="0">0</b><p>טיסות שצריך כדי להתחיל</p><span class="bar"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU'LL LEARN -->
+<section class="sec">
+  <div class="wrap">
+    <div class="kick" data-rv>מה תלמדו בוובינר</div>
+    <h2 data-rv style="--d:.1s">השאלות ששואלים אותי הכי הרבה. <span class="lime">תשובות מלאות, בלייב.</span></h2>
+    <div class="learn">
+      <article class="lc gl" data-rv style="--d:.05s">
+        <div class="vis"><div class="stack chk">
+          <div class="s1"><span>✓ הנכס</span><span>מצב, שיפוץ, מסמכים</span></div>
+          <div class="s2"><span>✓ המספרים</span><span>קנייה, שיפוץ, שווי</span></div>
+          <div class="s3"><span>✓ האנשים</span><span>מוכר, קבלן, מלווה</span></div>
+        </div></div>
+        <h3><i>01</i>איך בודקים נכס מרחוק?</h3>
+        <p>איך נראית בדיקה מסודרת של נכס בפלורידה כשאתם לא בשטח: אילו מסמכים לבקש, ומה בודקים בנכס, במספרים ובאנשים סביב העסקה.</p>
+      </article>
+      <article class="lc gl" data-rv style="--d:.15s">
+        <div class="vis rd">
+          <div class="radar"><i style="top:22%;left:30%;animation-delay:.2s"></i><i class="k" style="top:60%;left:70%;animation-delay:1.1s"></i><i style="top:72%;left:28%;animation-delay:1.9s"></i><i style="top:35%;left:76%;animation-delay:.7s"></i><i class="k" style="top:18%;left:58%;animation-delay:2.5s"></i><i style="top:50%;left:12%;animation-delay:2.9s"></i></div>
+          <div class="funnel"><b class="num">150</b> לידים בחודש<br><b class="num lime">מעט</b> עוברות את הבדיקה</div>
+        </div>
+        <h3><i>02</i>איפה העסקאות הטובות מתחבאות?</h3>
+        <p>לא מחפשים באתרים כמו כולם. אני אראה איך Sonar, התוכנה שבנינו, מוצאת בתים מתחת למחיר השוק, ולמה רובם נפסלים.</p>
+      </article>
+      <article class="lc gl" data-rv style="--d:.05s">
+        <div class="vis"><div class="tl">
+          <div class="big num">~45 <small>יום</small></div>
+          <div class="track"><div class="fill"></div></div>
+          <div class="marks"><span>חתימה</span><span>הריסה</span><span>שיפוץ</span><span>מוכן</span></div>
+        </div></div>
+        <h3><i>03</i>ממה בעצם מרוויחים?</h3>
+        <p>שכר דירה, עליית ערך ומה ההבדל ביניהם, מתי ואיך הכסף חוזר אליכם, ולמה כל יום שבית עומד ריק עולה כסף.</p>
+      </article>
+      <article class="lc gl" data-rv style="--d:.15s">
+        <div class="vis">
+          <svg class="spark" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6ef52" stop-opacity=".35"/><stop offset="1" stop-color="#c6ef52" stop-opacity="0"/></linearGradient></defs>
+            <line class="base" x1="0" y1="78" x2="300" y2="78"/>
+            <path class="ar" d="M300 96 C250 94 220 88 190 70 S120 30 80 26 S20 20 0 18 L0 120 L300 120Z" fill="url(#ga)"/>
+            <path class="ln" pathLength="1" d="M300 96 C250 94 220 88 190 70 S120 30 80 26 S20 20 0 18"/>
+          </svg>
+          <span class="sl a">מחיר קנייה</span><span class="sl b">שווי אחרי שיפוץ</span>
+        </div>
+        <h3><i>04</i>איך מזהים עסקה טובה?</h3>
+        <p>איך מחשבים את מחיר הקנייה של נכס, למה צריך להיזהר מנוסחאות, ומה הקשר בין הריבית לעסקה.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- OLD vs NEW -->
+<section class="inter">
+  <div class="wrap">
+    <h2 data-rv>הדרך הרגילה <span style="color:var(--dim)">מול</span> <span class="lime">הדרך שלנו</span></h2>
+    <div class="tog" data-rv style="--d:.15s"><span>הדרך הרגילה</span><span class="sw"><i></i></span><span class="lime">הדרך שלנו</span></div>
+  </div>
+</section>
+<section class="sec" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="vs">
+      <div class="row"><div class="hd">הדרך הרגילה</div><div></div><div class="hd">הדרך שלנו</div></div>
+      <div class="row" data-rv><div class="old">מחפשים עסקאות באתרים, כמו כולם</div><div class="ar">←</div><div class="new"><b>Sonar</b> סורקת מאגרים וסוכנים ומביאה כ-5 לידים ביום</div></div>
+      <div class="row" data-rv style="--d:.08s"><div class="old">טסים לארה״ב כדי לראות נכס</div><div class="ar">←</div><div class="new"><b>בדיקה מסודרת מרחוק</b> עם צוות שלנו בשטח</div></div>
+      <div class="row" data-rv style="--d:.16s"><div class="old">קבלן משנה שנעלם באמצע</div><div class="ar">←</div><div class="new"><b>60 אנשי צוות</b> משלנו, בלי קבלני משנה</div></div>
+      <div class="row" data-rv style="--d:.24s"><div class="old">קונים לפי נוסחה מהאינטרנט</div><div class="ar">←</div><div class="new"><b>מחשבים מחיר קנייה</b> לפי העסקה, לא לפי נוסחה</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FROM THE FIELD -->
+<section class="sec" style="padding-bottom:4rem">
+  <div class="wrap">
+    <div class="kick" data-rv>מהשטח</div>
+    <h2 data-rv style="--d:.1s">ככה נראה שבוע עבודה אצלנו בפלורידה.</h2>
+    <p class="sub" data-rv style="--d:.15s">צילומים אמיתיים מהאתרים שלנו. בוובינר תראו את הבתים האלה מקרוב.</p>
+  </div>
+  <div class="mq" style="--t:70s" data-mq="2,3,4,5,6,7,8"></div>
+  <div class="mq rev" style="--t:80s" data-mq="9,10,11,12,13,14,3"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec">
+  <div class="wrap about">
+    <div class="ph" data-rv><div class="frame"><img src="assets/hero.jpg" alt="אורי זוגלובק"></div></div>
+    <div>
+      <div class="kick" data-rv>מי מעביר</div>
+      <h2 data-rv style="--d:.1s">אורי זוגלובק</h2>
+      <p data-rv style="--d:.15s">משקיע ויזם נדל״ן, מייסד Soglowek Capital. אני ושותפיי רוכשים בממוצע כ-10 נכסים בחודש בפלורידה, עם צוות משלנו בשטח. בוובינר אני לא מוכר חלומות: אני מראה איך זה עובד באמת, כולל הסיכונים.</p>
+      <div class="facts" data-rv style="--d:.2s">
+        <span><b>35+</b> פליפים</span><span><b>~10</b> נכסים בחודש</span><span><b>60</b> אנשי צוות</span><span>פלורידה, ארה״ב</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT HAPPENS LIVE -->
+<section class="sec" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="kick" data-rv>מה יהיה בלייב</div>
+    <h2 data-rv style="--d:.1s">כשעה. ארבעה חלקים. בלי מצגות משעממות.</h2>
+    <div class="steps">
+      <div class="step" style="--i:0" data-rv><b>01</b><h4>למה ארה״ב</h4><p>למה נדל״ן ולא בורסה או פיקדון, ולמה דווקא שם.</p></div>
+      <div class="step" style="--i:1" data-rv><b>02</b><h4>בדיקה מרחוק</h4><p>מסמכים, מספרים ואנשים סביב העסקה.</p></div>
+      <div class="step" style="--i:2" data-rv><b>03</b><h4>עסקה וסיכון</h4><p>איך מזהים עסקה, מימון למשקיע זר, ומה אם משהו משתבש.</p></div>
+      <div class="step" style="--i:3" data-rv><b>04</b><h4>שאלות ותשובות</h4><p>שואלים אותי הכל, בלייב.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKET -->
+<section class="sec" id="reg">
+  <div class="wrap">
+    <div class="ticket" data-rv>
+      <div class="l">
+        <div class="live"><span class="pulse"></span><b>LIVE</b> · וובינר חינם</div>
+        <h2 style="margin-top:1.2rem">איך להרוויח כסף מנדל״ן בארה״ב מבלי לעלות על מטוס</h2>
+        <dl>
+          <dt>מתי</dt><dd>חמישי, 24 בדצמבר 2026</dd>
+          <dt>שעה</dt><dd class="num">19:00 <span style="font-weight:400;color:var(--mute)">שעון ישראל</span></dd>
+          <dt>איפה</dt><dd>לייב אונליין, כשעה</dd>
+          <dt>מחיר</dt><dd class="lime">חינם</dd>
+        </dl>
+      </div>
+      <div class="r">
+        <div style="color:var(--mute);font-size:.95rem">מתחילים בעוד</div>
+        <div class="cd" data-cd>
+          <div><b class="num" data-u="d">0</b><span>ימים</span></div>
+          <div><b class="num" data-u="h">0</b><span>שעות</span></div>
+          <div><b class="num" data-u="m">0</b><span>דקות</span></div>
+          <div><b class="num" data-u="s">0</b><span>שניות</span></div>
+        </div>
+        <a class="btn big reg" href="#">שריינו לי מקום <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+        <div style="color:var(--mute);font-size:.85rem">קישור גישה אישי יגיע אליכם למייל</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="kick" data-rv>שאלות נפוצות</div>
+    <h2 data-rv style="--d:.1s">לפני שנרשמים</h2>
+    <div class="faq">
+      <details data-rv><summary>הוובינר באמת חינם?</summary><p>כן. נרשמים, מקבלים למייל קישור גישה אישי ותזכורות, ומגיעים בחמישי ב-19:00.</p></details>
+      <details data-rv style="--d:.05s"><summary>אני צריך ניסיון בנדל״ן?</summary><p>לא. אין צורך בניסיון קודם. אני מסביר הכל מהבסיס.</p></details>
+      <details data-rv style="--d:.1s"><summary>צריך הרבה כסף כדי להתחיל?</summary><p>זו בדיוק אחת השאלות שאני עונה עליהן בלייב: כמה צריך כדי להתחיל, ואם אפשר גם עם סכום קטן.</p></details>
+      <details data-rv style="--d:.15s"><summary>אפשר לשאול שאלות?</summary><p>כן. החלק האחרון של הוובינר מוקדש לשאלות ותשובות.</p></details>
+      <details data-rv style="--d:.2s"><summary>לא אוכל להגיע. תהיה הקלטה?</summary><p>כן. אחרי המפגש נשלח לכל הנרשמים קישור לצפייה חוזרת.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="fin">
+  <div class="wrap">
+    <div class="live" data-rv><span class="pulse"></span><b>LIVE</b> · חמישי 24.12 · 19:00</div>
+    <h2 data-rv style="--d:.1s;margin-top:1.4rem">נתראה בחמישי <span class="lime">ב-7.</span></h2>
+    <p class="sub" data-rv style="--d:.15s">ערב אחד שיכול לשנות את הדרך שבה אתם מסתכלים על נדל״ן בארה״ב.</p>
+    <a class="btn big reg" href="#" data-rv style="--d:.2s">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Soglowek Capital</span>
+    <span>המפגש הוא שיעור חינוכי בלבד. אין כאן ייעוץ פיננסי, משפטי או מיסויי, ואין כאן הצעה להשקעה או גיוס כספים.</span>
+  </div>
+</footer>
+
+<a class="btn fab reg" id="fab" href="#">שריינו מקום בוובינר · חינם</a>
+
+<script>
+(function(){
+  var REG = "https://academy.soglowekcapital.com/he-weekly-webinar-registration";
+  document.querySelectorAll('.reg').forEach(function(a){ a.href = REG; a.target = "_blank"; a.rel = "noopener"; });
+
+  // marquee from site stills (duplicated list for seamless loop)
+  document.querySelectorAll('[data-mq]').forEach(function(el){
+    var ids = el.getAttribute('data-mq').split(',');
+    var html = '<ul>' + ids.map(function(i){ return '<li><img loading="lazy" src="assets/site'+i+'.jpg" alt=""></li>'; }).join('') + '</ul>';
+    el.innerHTML = html + html.replace('<ul>','<ul aria-hidden="true">');
+  });
+
+  // word-by-word scroll text: [brackets] = highlighted phrase
+  var p = document.querySelector('[data-words]');
+  if (p){
+    var out = '', hl = false;
+    p.textContent.split(/(\[|\])/).forEach(function(chunk){
+      if (chunk === '[') { hl = true; return; }
+      if (chunk === ']') { hl = false; return; }
+      chunk.split(/(\s+)/).forEach(function(w){
+        if (!w.trim()) { out += w; return; }
+        out += '<span class="w' + (hl ? ' hl' : '') + '">' + w + '</span>';
+      });
+    });
+    p.innerHTML = out;
+  }
+  var words = document.querySelectorAll('.st .w'), st = document.getElementById('st');
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) document.documentElement.classList.add('rv-on');
+
+  // reveal + counters
+  function count(el){
+    var to = +el.dataset.count, pre = el.dataset.pre || '', suf = el.dataset.suf || '', t0 = null, dur = 1800;
+    if (reduce){ el.textContent = pre + to + suf; return; }
+    function f(t){ if(!t0) t0 = t; var k = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - k, 4);
+      el.textContent = pre + Math.round(to * e).toLocaleString('en-US') + suf; if (k < 1) requestAnimationFrame(f); }
+    requestAnimationFrame(f);
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(count);
+      io.unobserve(e.target);
+    });
+  }, {threshold:.18, rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('[data-rv]').forEach(function(el){ io.observe(el); });
+
+  // cursor glow on glass cards
+  document.querySelectorAll('.gl').forEach(function(c){
+    c.addEventListener('pointermove', function(ev){
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (ev.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (ev.clientY - r.top) + 'px');
+    });
+  });
+
+  // scroll: nav, fab, scroll-lit words
+  var nav = document.getElementById('nav'), fab = document.getElementById('fab'), reg = document.getElementById('reg');
+  function onScroll(){
+    var y = window.scrollY, vh = window.innerHeight;
+    nav.classList.toggle('solid', y > 30);
+    var rr = reg.getBoundingClientRect();
+    fab.classList.toggle('show', y > vh * .8 && !(rr.top < vh && rr.bottom > 0));
+    if (st && words.length){
+      var r = st.getBoundingClientRect();
+      var k = Math.min(Math.max((vh * .55 - r.top) / (r.height - vh * .45), 0), 1);
+      var n = Math.round(k * words.length * 1.08);
+      words.forEach(function(w, i){ w.classList.toggle('on', reduce || i < n); });
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  // countdown to Thu 24.12.2026 19:00 Israel time (UTC+2)
+  var target = Date.parse('2026-12-24T19:00:00+02:00');
+  var cds = document.querySelectorAll('[data-cd]');
+  function tick(){
+    var s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    var v = {d:Math.floor(s/86400), h:Math.floor(s%86400/3600), m:Math.floor(s%3600/60), s:s%60};
+    cds.forEach(function(cd){
+      cd.querySelectorAll('[data-u]').forEach(function(b){
+        var u = b.dataset.u, val = (u === 'd' ? v[u] : String(v[u]).padStart(2,'0'));
+        if (b.textContent != val) b.textContent = val;
+      });
+    });
+  }
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
