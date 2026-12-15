@@ -285,6 +285,57 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .rv-on [data-rv]{opacity:1;transform:none}
   .st .w{color:#fff}
 }
+
+/* registration modal — Kajabi form 2149799467 */
+.reg-modal{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center}
+.reg-modal.open{display:flex}
+.reg-modal[hidden]{display:none!important}
+.reg-modal__backdrop{position:absolute;inset:0;background:rgba(2,8,41,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.reg-modal__panel{position:relative;z-index:1;width:100%;max-height:calc(100dvh - .35rem);overflow:auto;background:linear-gradient(165deg,rgba(18,40,150,.72),rgba(4,12,62,.96) 55%);border:1px solid var(--line);border-bottom:0;border-radius:1.4rem 1.4rem 0 0;padding:1.35rem 1.15rem calc(1.15rem + env(safe-area-inset-bottom));box-shadow:0 -1.2rem 4rem rgba(0,0,0,.45)}
+.reg-modal__x{position:absolute;top:.7rem;inset-inline-end:.7rem;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:rgba(2,8,41,.45);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.reg-modal__x svg{width:1.15rem;height:1.15rem}
+.reg-modal__x:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.reg-modal__title{font-size:1.55rem;line-height:1.2;margin:0 0 .45rem;padding-inline-end:2.6rem;max-width:none}
+.reg-modal__sub{color:var(--mute);font-size:1rem;font-weight:300;margin:0 0 1.1rem;max-width:none}
+#reg-modal .kajabi-form--inline{background:transparent;padding:0;border-radius:0;max-width:none}
+#reg-modal #kajabi-form .kajabi-form__content{max-width:none}
+#reg-modal #kajabi-form .kajabi-form__title,
+#reg-modal #kajabi-form .kajabi-form__subtitle{display:none}
+#reg-modal #kajabi-form .kajabi-form__form-item{margin-bottom:.7rem}
+#reg-modal #kajabi-form .kajabi-form__form-item input{
+  font-family:Heebo,system-ui,sans-serif;font-size:16px;font-weight:400;height:3.15rem;
+  padding:0 1rem;color:#fff;background:rgba(2,8,41,.55);border:1px solid rgba(255,255,255,.16);
+  border-radius:.9rem;box-shadow:none
+}
+#reg-modal #kajabi-form .kajabi-form__form-item input:hover,
+#reg-modal #kajabi-form .kajabi-form__form-item input:focus{border-color:var(--lime)}
+#reg-modal #kajabi-form .kajabi-form__form-item input::placeholder{color:rgba(255,255,255,.45)}
+#reg-modal #kajabi-form input[type="email"],
+#reg-modal #kajabi-form input[name="form_submission[custom_1]"]{direction:ltr;text-align:right}
+#reg-modal #kajabi-form input:-webkit-autofill{-webkit-text-fill-color:#fff;caret-color:#fff;box-shadow:0 0 0 1000px #0c1a55 inset}
+#reg-modal #kajabi-form .kajabi-form__form-item.checkbox-field{margin-top:.35rem}
+#reg-modal #kajabi-form .kajabi-form__form-item.checkbox-field label{
+  position:relative;color:rgba(255,255,255,.86);font-family:Heebo,system-ui,sans-serif;font-size:.98rem;line-height:1.45
+}
+#reg-modal #kajabi-form .kajabi-form__form-item.checkbox-field label:before{
+  border-color:rgba(255,255,255,.4);background:rgba(2,8,41,.35);top:.1rem
+}
+#reg-modal #kajabi-form .kajabi-form__form-item.checkbox-field label:focus-within:before{outline:2px solid var(--lime);outline-offset:2px}
+#reg-modal #kajabi-form .kajabi-form__form-item.checkbox-field input[type="checkbox"]{
+  display:block;position:absolute;opacity:0;width:2.4rem;height:2.4rem;margin:0;top:-.15rem;inset-inline-start:-.3rem;z-index:2;cursor:pointer
+}
+#reg-modal #kajabi-form .kajabi-form__form-item.checkbox-field input[type="checkbox"]+span:after{left:auto;right:.3rem;top:.45rem}
+#reg-modal #kajabi-form .kajabi-form__btn{
+  display:block;width:100%;height:3.4rem;margin-top:.85rem;padding:0 1.2rem;border:0;border-radius:999px;cursor:pointer;
+  font-family:Heebo,system-ui,sans-serif;font-size:1.05rem;font-weight:700;color:#06103f;
+  background:linear-gradient(100deg,var(--lime2),var(--lime));box-shadow:0 .8rem 2.4rem -.8rem rgba(198,239,82,.55)
+}
+#reg-modal #kajabi-form .kajabi-form__btn:hover{background:linear-gradient(100deg,var(--lime2),var(--lime));filter:brightness(1.05)}
+@media (min-width:700px){
+  .reg-modal{align-items:center;padding:1.5rem}
+  .reg-modal__panel{width:min(28.5rem,100%);max-height:calc(100dvh - 3rem);border-radius:1.5rem;border-bottom:1px solid var(--line);padding:1.7rem 1.5rem 1.4rem}
+  .reg-modal__title{font-size:1.7rem}
+}
 </style>
 </head>
 <body>
@@ -294,7 +345,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#top" class="brand"><img src="assets/logo.png" alt=""><span>SOGLOWEK<small>CAPITAL</small></span></a>
-    <a class="btn sm reg" href="#">שריינו מקום</a>
+    <a class="btn sm reg" href="https://academy.soglowekcapital.com/he-weekly-webinar-registration">שריינו מקום</a>
   </div>
 </header>
 
@@ -311,7 +362,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       </h1>
       <p class="lede fadein" style="--d:.6s">בלי לטוס, בלי אנגלית מושלמת ובלי להתעסק עם דיירים. בוובינר לייב אני מראה איך בודקים נכס בפלורידה כמו שצריך כשאתם לא בשטח, איך מזהים עסקה טובה, איך בונים פורטפוליו שמכניס כסף כל חודש, ואילו טעויות לא לעשות לפני שחותמים.</p>
       <div class="hero-cta fadein" style="--d:.8s">
-        <a class="btn big reg" href="#">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+        <a class="btn big reg" href="https://academy.soglowekcapital.com/he-weekly-webinar-registration">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
         <div class="when">חינם · <strong>לייב אונליין</strong> · כשעה</div>
       </div>
       <div class="cd fadein" style="--d:1s" data-cd>
@@ -483,7 +534,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
           <div><b class="num" data-u="m">0</b><span>דקות</span></div>
           <div><b class="num" data-u="s">0</b><span>שניות</span></div>
         </div>
-        <a class="btn big reg" href="#">שריינו לי מקום <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+        <a class="btn big reg" href="https://academy.soglowekcapital.com/he-weekly-webinar-registration">שריינו לי מקום <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
         <div style="color:var(--mute);font-size:.85rem">קישור גישה אישי יגיע אליכם למייל</div>
       </div>
     </div>
@@ -510,7 +561,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     <div class="live" data-rv><span class="pulse"></span><b>LIVE</b> · חמישי 7.1 · 19:00</div>
     <h2 data-rv style="--d:.1s;margin-top:1.4rem">נתראה בחמישי <span class="lime">ב-7.</span></h2>
     <p class="sub" data-rv style="--d:.15s">ערב אחד שיכול לשנות את הדרך שבה אתם מסתכלים על נדל״ן בארה״ב.</p>
-    <a class="btn big reg" href="#" data-rv style="--d:.2s">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+    <a class="btn big reg" href="https://academy.soglowekcapital.com/he-weekly-webinar-registration" data-rv style="--d:.2s">שריינו לי מקום בוובינר <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
   </div>
 </section>
 </main>
@@ -522,12 +573,129 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </footer>
 
-<a class="btn fab reg" id="fab" href="#">שריינו מקום בוובינר · חינם</a>
+<a class="btn fab reg" id="fab" href="https://academy.soglowekcapital.com/he-weekly-webinar-registration">שריינו מקום בוובינר · חינם</a>
+
+<div class="reg-modal" id="reg-modal" hidden>
+  <div class="reg-modal__backdrop" data-reg-close></div>
+  <div class="reg-modal__panel" role="dialog" aria-modal="true" aria-labelledby="reg-modal-title" aria-describedby="reg-modal-sub">
+    <button type="button" class="reg-modal__x" data-reg-close aria-label="סגירה">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <h2 class="reg-modal__title" id="reg-modal-title">הרשמה לוובינר</h2>
+    <p class="reg-modal__sub" id="reg-modal-sub">מלאו שם ואימייל, ונשלח לכם את קישור השידור ואת התזכורות למייל</p>
+    <div class="reg-modal__form">
+      <script src="https://academy.soglowekcapital.com/forms/2149799467/embed.js"></script>
+    </div>
+  </div>
+</div>
 
 <script>
 (function(){
   var REG = "https://academy.soglowekcapital.com/he-weekly-webinar-registration";
-  document.querySelectorAll('.reg').forEach(function(a){ a.href = REG; a.target = "_blank"; a.rel = "noopener"; });
+  var modal = document.getElementById('reg-modal');
+  var panel = modal.querySelector('.reg-modal__panel');
+  var formRoot = document.getElementById('kajabi-form');
+  var scrollY = 0;
+  var lastFocus = null;
+
+  if (formRoot){
+    formRoot.querySelectorAll('.kajabi-form__title, .kajabi-form__subtitle').forEach(function(el){ el.remove(); });
+    var submit = formRoot.querySelector('button[type="submit"]');
+    if (submit) submit.textContent = 'להרשמה החופשית';
+    formRoot.querySelectorAll('input[placeholder]').forEach(function(el){
+      if (!el.getAttribute('aria-label')) el.setAttribute('aria-label', el.getAttribute('placeholder'));
+    });
+    var email = formRoot.querySelector('input[type="email"]');
+    if (email){ email.setAttribute('autocomplete','email'); email.setAttribute('inputmode','email'); }
+    var fullName = formRoot.querySelector('input[name="form_submission[name]"]');
+    if (fullName) fullName.setAttribute('autocomplete','name');
+    var phone = formRoot.querySelector('input[name="form_submission[custom_1]"]');
+    if (phone){ phone.setAttribute('autocomplete','tel'); phone.setAttribute('inputmode','tel'); }
+  }
+
+  function lockScroll(){
+    scrollY = window.scrollY || window.pageYOffset || 0;
+    document.body.style.position = 'fixed';
+    document.body.style.top = '-' + scrollY + 'px';
+    document.body.style.left = '0';
+    document.body.style.right = '0';
+    document.body.style.width = '100%';
+  }
+  function unlockScroll(){
+    var root = document.documentElement;
+    var prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.left = '';
+    document.body.style.right = '';
+    document.body.style.width = '';
+    window.scrollTo(0, scrollY);
+    root.style.scrollBehavior = prev;
+  }
+  function setPageInert(on){
+    [document.querySelector('header'), document.querySelector('main'), document.querySelector('footer'), document.getElementById('fab')].forEach(function(el){
+      if (!el) return;
+      if (on) el.setAttribute('inert','');
+      else el.removeAttribute('inert');
+    });
+  }
+  function openModal(trigger){
+    if (!formRoot) return false;
+    lastFocus = trigger || document.activeElement;
+    modal.hidden = false;
+    modal.classList.add('open');
+    lockScroll();
+    setPageInert(true);
+    var focusEl = formRoot.querySelector('input[name="form_submission[name]"]');
+    var coarse = window.matchMedia('(pointer: coarse)').matches;
+    if (!coarse && focusEl) focusEl.focus();
+    else modal.querySelector('.reg-modal__x').focus();
+    return true;
+  }
+  function closeModal(){
+    if (modal.hidden) return;
+    modal.classList.remove('open');
+    modal.hidden = true;
+    unlockScroll();
+    setPageInert(false);
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    window.scrollTo(0, scrollY);
+  }
+  function focusable(root){
+    var nodes = root.querySelectorAll('button, a[href], input, select, textarea');
+    var list = [];
+    for (var i = 0; i < nodes.length; i++){
+      var n = nodes[i];
+      if (n.disabled || n.type === 'hidden') continue;
+      var style = window.getComputedStyle(n);
+      if (style.display === 'none' || style.visibility === 'hidden') continue;
+      list.push(n);
+    }
+    return list;
+  }
+
+  document.querySelectorAll('.reg').forEach(function(a){
+    a.href = REG;
+    a.rel = 'noopener';
+    a.addEventListener('click', function(ev){
+      if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      if (openModal(a)) ev.preventDefault();
+    });
+  });
+  modal.addEventListener('click', function(ev){
+    if (ev.target.closest('[data-reg-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function(ev){
+    if (modal.hidden) return;
+    if (ev.key === 'Escape'){ ev.preventDefault(); closeModal(); return; }
+    if (ev.key !== 'Tab') return;
+    var list = focusable(panel);
+    if (!list.length) return;
+    var first = list[0], last = list[list.length - 1];
+    if (ev.shiftKey && document.activeElement === first){ ev.preventDefault(); last.focus(); }
+    else if (!ev.shiftKey && document.activeElement === last){ ev.preventDefault(); first.focus(); }
+  });
 
   // marquee from site stills (duplicated list for seamless loop)
   document.querySelectorAll('[data-mq]').forEach(function(el){
