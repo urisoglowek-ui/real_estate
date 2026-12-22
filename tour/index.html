@@ -335,6 +335,69 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .home{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.8rem 3rem;margin-top:2.6rem}.home li{display:flex;gap:1rem}.home svg{flex:none;width:2rem;height:2rem;padding:.3rem;border-radius:50%;background:rgba(198,239,82,.14);fill:none;stroke:var(--lime);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.home path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s var(--e) .5s}.home .in path{stroke-dashoffset:0}.home h3{font-size:1.25rem}.home p{color:var(--mute)}
 .ticket ul{list-style:none;display:grid;gap:.5rem;margin-top:1.4rem}.ticket li{padding-inline-start:1.3rem;position:relative;color:rgba(255,255,255,.85)}.ticket li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:.5rem;height:.5rem;border-radius:50%;background:var(--lime)}
 .ticket .r .btn{width:100%;max-width:20rem}.ct{direction:ltr;unicode-bidi:isolate;font-family:Inter,sans-serif}
+.ticket{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+.ticket .r{align-items:stretch;text-align:center}
+.ticket .r h3,.ticket .r .kform-sub,.ticket .r .kform-note{width:100%}
+.kform-sub{color:var(--mute);font-size:.98rem;font-weight:300;line-height:1.45;max-width:26rem;margin-inline:auto}
+.kform{width:100%;text-align:right}
+.kform-note{color:var(--mute);font-size:.95rem}
+
+/* Kajabi waitlist form 2149820869 */
+#reg .kajabi-form--inline{background:transparent;padding:0;border-radius:0;max-width:none;width:100%}
+#reg #kajabi-form{width:100%;color-scheme:dark}
+#reg #kajabi-form .kajabi-form__content{max-width:none;width:100%}
+#reg #kajabi-form .kajabi-form__title,
+#reg #kajabi-form .kajabi-form__subtitle{display:none!important}
+#reg #kajabi-form fieldset{border:0;margin:0;padding:0;min-width:0}
+#reg #kajabi-form .kajabi-form__form-item{margin-bottom:.7rem}
+#reg #kajabi-form .kform-label{
+  display:block;margin:0 0 .35rem;color:rgba(255,255,255,.82);
+  font-family:Heebo,system-ui,sans-serif;font-size:.92rem;font-weight:500;line-height:1.35;text-align:right
+}
+#reg #kajabi-form .kajabi-form__form-item input,
+#reg #kajabi-form .kajabi-form__form-item select{
+  font-family:Heebo,system-ui,sans-serif;font-size:16px;font-weight:400;width:100%;height:3.15rem;
+  padding-block:0;padding-inline:1rem;color:#fff;background:rgba(2,8,41,.55);
+  border:1px solid rgba(255,255,255,.16);border-radius:.9rem;box-shadow:none;
+  -webkit-appearance:none;-moz-appearance:none;appearance:none
+}
+#reg #kajabi-form .kajabi-form__form-item input:hover,
+#reg #kajabi-form .kajabi-form__form-item input:focus,
+#reg #kajabi-form .kajabi-form__form-item select:hover,
+#reg #kajabi-form .kajabi-form__form-item select:focus{border-color:var(--lime)}
+#reg #kajabi-form .kajabi-form__form-item input::placeholder{color:rgba(255,255,255,.5)}
+#reg #kajabi-form input[type="email"],
+#reg #kajabi-form input[type="tel"],
+#reg #kajabi-form input[name="form_submission[phone_number]"]{direction:ltr;text-align:right}
+#reg #kajabi-form input:-webkit-autofill{-webkit-text-fill-color:#fff;caret-color:#fff;box-shadow:0 0 0 1000px #0c1a55 inset}
+#reg #kajabi-form .kajabi-form__form-item select{
+  cursor:pointer;color-scheme:dark;line-height:3.15rem;
+  padding-inline-start:1rem;padding-inline-end:2.4rem;
+  background-color:rgba(2,8,41,.72);background-image:none
+}
+#reg #kajabi-form .kajabi-form__form-item select:invalid,
+#reg #kajabi-form .kajabi-form__form-item select.is-placeholder{color:rgba(255,255,255,.62)}
+#reg #kajabi-form .kajabi-form__form-item select:valid{color:#fff}
+#reg #kajabi-form .kajabi-form__form-item select option{
+  color:#06103f;background-color:#eef3ff;font-family:Heebo,system-ui,sans-serif;font-size:16px
+}
+#reg #kajabi-form .kajabi-form__form-item select option[value=""]{color:#3a4570}
+#reg #kajabi-form .kajabi-form__form-item.select-box-field:before{
+  position:absolute;top:50%;right:auto;left:1rem;
+  width:.7rem;height:.45rem;margin:0;transform:translateY(-50%);pointer-events:none;content:"";
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23c6ef52' d='M1.1.8 6 5.7 10.9.8 12 1.9 6 7.9 0 1.9z'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:center;background-size:contain
+}
+#reg #kajabi-form .kajabi-form__btn{
+  display:block;width:100%;height:3.4rem;margin-top:.85rem;padding:0 1.2rem;border:0;border-radius:999px;cursor:pointer;
+  font-family:Heebo,system-ui,sans-serif;font-size:1.05rem;font-weight:700;color:#06103f;text-align:center;
+  background:linear-gradient(100deg,var(--lime2),var(--lime));box-shadow:0 .8rem 2.4rem -.8rem rgba(198,239,82,.55)
+}
+#reg #kajabi-form .kajabi-form__btn:hover{background:linear-gradient(100deg,var(--lime2),var(--lime));filter:brightness(1.05)}
+#reg #kajabi-form .parsley-errors-list{color:#ffb4b8;font-size:.88rem;padding:0;margin:.35rem 0 0;list-style:none;text-align:right}
+@media (max-width:900px){
+  .ticket{grid-template-columns:1fr}
+}
 .wus{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem;margin-top:3rem}
 .wu{grid-column:span 2;border-radius:1.6rem;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}.wu.w{grid-column:span 3}
 .wu .im{aspect-ratio:1.25;overflow:hidden}.wu img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--e)}.wu:hover img{transform:scale(1.05)}
@@ -468,7 +531,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <p class="src">המחיר ותנאי ההרשמה יפורסמו בקרוב.</p>
     </div>
     <div class="r">
-      <h3 style="font-size:1.5rem">שריינו מקום</h3><a class="btn big" href="mailto:uri@soglowekcapital.com?subject=%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99%20%D7%94%D7%A7%D7%9C%D7%A2%D7%99%D7%9D%20%D7%91%D7%A4%D7%9C%D7%95%D7%A8%D7%99%D7%93%D7%94%2C%2011-14.1.2027">כתבו לנו מייל</a><div style="color:var(--mute);font-size:.95rem">שאלות? <a class="ct" href="mailto:uri@soglowekcapital.com?subject=%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99%20%D7%94%D7%A7%D7%9C%D7%A2%D7%99%D7%9D%20%D7%91%D7%A4%D7%9C%D7%95%D7%A8%D7%99%D7%93%D7%94%2C%2011-14.1.2027">uri@soglowekcapital.com</a></div>
+      <h3 style="font-size:1.5rem">שריינו מקום</h3>
+      <p class="kform-sub">השאירו פרטים ונעדכן אתכם במייל ברגע שייסגרו התאריכים</p>
+      <div class="kform">
+        <script src="https://academy.soglowekcapital.com/forms/2149820869/embed.js"></script>
+      </div>
+      <div class="kform-note">שאלות? <a class="ct" href="mailto:uri@soglowekcapital.com?subject=%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99%20%D7%94%D7%A7%D7%9C%D7%A2%D7%99%D7%9D%20%D7%91%D7%A4%D7%9C%D7%95%D7%A8%D7%99%D7%93%D7%94%2C%2011-14.1.2027">uri@soglowekcapital.com</a></div>
     </div>
   </div>
 </div></section>
@@ -568,7 +636,60 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   onScroll();
 
 
-  var kb = document.querySelector('.kform button[type="submit"]'); if (kb) kb.textContent = 'שריינו לי מקום';
+  // Kajabi embed 2149820869: hide English chrome, localize phone + submit
+  (function(){
+    var host = document.querySelector('#reg .kform');
+    if (!host) return;
+    var PHONE = 'טלפון ליצירת קשר';
+    var SUBMIT = 'שריינו לי מקום';
+    function apply(){
+      var root = host.querySelector('#kajabi-form') || document.getElementById('kajabi-form');
+      if (!root || !host.contains(root)) return;
+      root.querySelectorAll('.kajabi-form__title, .kajabi-form__subtitle').forEach(function(el){
+        if (el.style.display !== 'none') el.style.display = 'none';
+      });
+      var submit = root.querySelector('button[type="submit"]');
+      if (submit && submit.textContent !== SUBMIT) submit.textContent = SUBMIT;
+      var phone = root.querySelector('input[name="form_submission[phone_number]"], input[type="tel"]');
+      if (phone){
+        if (phone.getAttribute('placeholder') !== PHONE) phone.setAttribute('placeholder', PHONE);
+        phone.setAttribute('aria-label', PHONE);
+        phone.setAttribute('autocomplete', 'tel');
+        phone.setAttribute('inputmode', 'tel');
+      }
+      root.querySelectorAll('input[placeholder]').forEach(function(el){
+        if (!el.getAttribute('aria-label')) el.setAttribute('aria-label', el.getAttribute('placeholder'));
+      });
+      var email = root.querySelector('input[type="email"]');
+      if (email){ email.setAttribute('autocomplete','email'); email.setAttribute('inputmode','email'); }
+      var fullName = root.querySelector('input[name="form_submission[name]"]');
+      if (fullName) fullName.setAttribute('autocomplete','name');
+      root.querySelectorAll('select').forEach(function(sel){
+        var item = sel.closest('.kajabi-form__form-item');
+        var question = sel.getAttribute('data-kform-question') || sel.getAttribute('placeholder') || (sel.options[0] && sel.options[0].value === '' ? sel.options[0].textContent : '') || '';
+        if (question) sel.setAttribute('data-kform-question', question);
+        if (item && question && !item.querySelector('.kform-label')){
+          var lab = document.createElement('label');
+          lab.className = 'kform-label';
+          if (sel.id) lab.htmlFor = sel.id;
+          lab.textContent = question;
+          item.insertBefore(lab, sel);
+        }
+        if (sel.options[0] && sel.options[0].value === '' && sel.options[0].textContent !== 'בחרו אפשרות'){
+          sel.options[0].textContent = 'בחרו אפשרות';
+        }
+        sel.classList.toggle('is-placeholder', !sel.value);
+        if (question) sel.setAttribute('aria-label', question);
+        if (!sel.dataset.kformBound){
+          sel.dataset.kformBound = '1';
+          sel.addEventListener('change', function(){ sel.classList.toggle('is-placeholder', !sel.value); });
+        }
+      });
+    }
+    apply();
+    new MutationObserver(apply).observe(host, {childList:true, subtree:true, characterData:true, attributes:true, attributeFilter:['placeholder']});
+    var tries = 0, timer = setInterval(function(){ apply(); if (++tries > 40) clearInterval(timer); }, 150);
+  })();
   // deal tabs (arrow keys supported) + bar animation
   var tabs = [].slice.call(document.querySelectorAll('.tabs button'));
   function play(d){ d.classList.remove('play'); void d.offsetWidth; d.classList.add('play'); }
