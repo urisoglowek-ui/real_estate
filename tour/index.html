@@ -326,6 +326,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .note{grid-column:1/-1;color:rgba(255,255,255,.55);font-size:.88rem}
 .steps.five{grid-template-columns:repeat(5,1fr)}.steps.five .step{animation-duration:10s}
 /* partners */
+.duo.tri{grid-template-columns:repeat(3,1fr)}.tri .im{aspect-ratio:1}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3rem}.who{border-radius:1.8rem;overflow:hidden;background:var(--card);border:1px solid var(--line)}.who .im{overflow:hidden;aspect-ratio:1.15}.who img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;transition:transform 1.2s var(--e)}.who:hover img{transform:scale(1.04)}
 .who div.tx{padding:1.5rem 1.7rem 1.8rem}.who h3{font-size:1.6rem}.who .rl{color:var(--lime);font-weight:600}.who p{color:var(--mute);margin-top:.5rem}
 .ils{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem}.ic{padding:1.5rem;border-radius:1.3rem;border:1px solid var(--line);background:var(--card)}.ic h3{font-size:1.2rem;margin-bottom:.4rem}.ic p{color:var(--mute)}
@@ -345,7 +346,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .dn b{direction:ltr}.days .dn small{font-size:.72rem}.days .dn b{font-size:1.45rem}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
 @media (max-width:900px){.wu,.wu.w{grid-column:span 3}.wu:nth-child(3){grid-column:1/-1}.wu:nth-child(3) .im{aspect-ratio:2}.tpa{grid-template-columns:1fr;gap:2.2rem}.mapbox{max-width:26rem;margin-inline:auto;width:100%}.deal{grid-template-columns:1fr}.ils{grid-template-columns:1fr}.mt{grid-template-columns:2rem 1fr 1fr;align-items:start;row-gap:.7rem}.mt h3{grid-column:2/-1}.mt div:nth-of-type(1){grid-column:2}}
-@media (max-width:620px){.wus{grid-template-columns:1fr}.wu,.wu.w,.wu:nth-child(3){grid-column:auto}.wu:nth-child(3) .im{aspect-ratio:1.25}.days .dn b{font-size:1.05rem}.days .dn small{font-size:.6rem}.duo,.ils,.home,.how,.steps.five{grid-template-columns:1fr}.day{grid-template-columns:3.4rem 1fr;gap:.9rem;align-items:start}.dn{width:3.4rem;height:3.4rem}.dn b{font-size:1.35rem}.dn small{font-size:.68rem}.days::before,.days .prog{inset-inline-start:1.65rem}.dc{padding:1.2rem}
+@media (max-width:620px){.duo.tri{grid-template-columns:1fr}.wus{grid-template-columns:1fr}.wu,.wu.w,.wu:nth-child(3){grid-column:auto}.wu:nth-child(3) .im{aspect-ratio:1.25}.days .dn b{font-size:1.05rem}.days .dn small{font-size:.6rem}.duo,.ils,.home,.how,.steps.five{grid-template-columns:1fr}.day{grid-template-columns:3.4rem 1fr;gap:.9rem;align-items:start}.dn{width:3.4rem;height:3.4rem}.dn b{font-size:1.35rem}.dn small{font-size:.68rem}.days::before,.days .prog{inset-inline-start:1.65rem}.dc{padding:1.2rem}
  .tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--g)*-1);padding:.3rem var(--g);scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{flex:none}.st{min-height:130vh}.res{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.fl .route,.home path{stroke-dashoffset:0}.tk i{transform:none}.calc div{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
@@ -439,11 +440,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </section>
 
 <section class="sec"><div class="wrap">
-  <div class="kick" data-rv>עם מי אתם מסתובבים</div>
-  <h2 data-rv>שני שותפים <span class="lime">שעושים את זה בשטח</span></h2>
-  <div class="duo">
-    <article class="who" data-rv><div class="im"><img src="assets/uri.jpg" alt="אורי זוגלובק" loading="lazy"></div><div class="tx"><h3>אורי זוגלובק</h3><div class="rl">מייסד Soglowek Capital</div><p>אחראי על ניתוח העסקאות ועל אסטרטגיית ההון. לפני כן עבד בפיתוח מגדלי יוקרה בפלורידה.</p></div></article>
-    <article class="who" data-rv style="--d:.1s"><div class="im"><img src="assets/meke.jpg" alt="מקה" loading="lazy"></div><div class="tx"><h3>מקה</h3><div class="rl">איתור עסקאות וניהול בשטח</div><p>מוצא את הנכסים, מנהל את השיפוצים ואת ההשכרה. מ-2018 בונה עסק לקבלנות שיפוצים, שעומד מאחורי הפרויקטים.</p></div></article>
+  <div class="kick" data-rv>מי אנחנו</div>
+  <h2 data-rv>השותפים <span class="lime">שעושים את זה בשטח</span></h2>
+  <div class="duo tri">
+    <article class="who" data-rv><div class="im"><img src="assets/uri.jpg" alt="אורי זוגלובק" loading="lazy"></div><div class="tx"><h3>אורי זוגלובק</h3><div class="rl">מייסד Soglowek Capital</div><p>ייסד את החברה, <bdi>Co-Founder</bdi> של <bdi>Soglowek Family Office</bdi>.</p></div></article>
+    <article class="who" data-rv style="--d:.1s"><div class="im"><img src="assets/meke.jpg" alt="אלברטו (מקה) קטן" loading="lazy"></div><div class="tx"><h3>אלברטו (מקה) קטן</h3><div class="rl">שותף בזוגלובק קפיטל</div><p>יזם בעל ניסיון ארוך בבניית פורטפוליו.</p></div></article>
+    <article class="who" data-rv style="--d:.2s"><div class="im"><img src="assets/beau.jpg" alt="Beau Vuillemot" loading="lazy"></div><div class="tx"><h3><bdi>Beau Vuillemot</bdi></h3><div class="rl">מתמחה בהקמת חברות</div><p>הקים מותג מוביל בעולם ה-<bdi>Ecomm</bdi>.</p></div></article>
   </div>
 </div></section>
 
