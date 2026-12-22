@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>מאחורי הקלעים בפלורידה · 11–14.1.2027 | UBM Ventures</title>
-<meta name="description" content="ארבעה ימים מאחורי הקלעים של עסקי הנדל״ן שלנו בפלורידה, עם אורי זוגלובק ומקה. לא קורס: on the job training. 11–14.1.2027, 20 מקומות.">
+<meta name="description" content="ארבעה ימים בתוך הנכסים שלנו בפלורידה, עם אורי זוגלובק ומקה. לא קורס: on the job training. סבב ראשון, 11–14.1.2027, 20 מקומות בלבד.">
 <meta property="og:title" content="מאחורי הקלעים של הנדל״ן בארה״ב">
-<meta property="og:description" content="לא קורס. On the job training בפלורידה · 11–14.1.2027 · 20 מקומות">
+<meta property="og:description" content="לא שקפים ולא יוטיוב. נכסים אמיתיים בפלורידה · 11–14.1.2027 · 20 מקומות בלבד">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#020829">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -403,6 +403,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .wu .im{aspect-ratio:1.25;overflow:hidden}.wu img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--e)}.wu:hover img{transform:scale(1.05)}
 .wu .tx{padding:1.4rem 1.6rem 1.7rem}.wu h3{font-size:1.4rem;line-height:1.25;margin-bottom:.4rem}.wu p{color:var(--mute)}
 .wu.w{background:linear-gradient(150deg,rgba(24,56,200,.45),rgba(4,13,70,.6))}
+.wu.pics{grid-column:span 4}
+.wu.cost{grid-column:span 2}
+.wu.reno{grid-column:1/-1}
+.wu .mosaic{display:grid;gap:.38rem;padding:.38rem;background:rgba(2,8,41,.62);aspect-ratio:auto;overflow:hidden}
+.wu.pics .mosaic{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));min-height:17.5rem;aspect-ratio:1.62}
+.wu.reno .mosaic{grid-template-columns:repeat(6,1fr);grid-template-rows:minmax(0,1fr);min-height:11.5rem;aspect-ratio:3.55}
+.wu .mosaic img{width:100%;height:100%;min-width:0;min-height:0;object-fit:cover;border-radius:.72rem;border:1px solid rgba(255,255,255,.1);background:#06103f}
+.wu:hover .mosaic img{transform:none}
+.wu .mosaic img:hover{transform:scale(1.045)}
+.wu.pics .mosaic img:nth-child(1){object-position:50% 42%}
+.wu.pics .mosaic img:nth-child(2){object-position:50% 48%}
+.wu.pics .mosaic img:nth-child(3){object-position:50% 40%}
+.wu.pics .mosaic img:nth-child(4){object-position:50% 55%}
+.wu.pics .mosaic img:nth-child(5){object-position:50% 48%}
+.wu.pics .mosaic img:nth-child(6){object-position:42% 50%}
+.wu.reno .mosaic img:nth-child(1){object-position:50% 38%}
+.wu.reno .mosaic img:nth-child(2){object-position:50% 42%}
+.wu.reno .mosaic img:nth-child(3){object-position:50% 55%}
+.wu.reno .mosaic img:nth-child(4){object-position:50% 40%}
+.wu.reno .mosaic img:nth-child(5){object-position:50% 48%}
+.wu.reno .mosaic img:nth-child(6){object-position:50% 45%}
 .calc{aspect-ratio:1.25;padding:1.5rem 1.6rem;display:flex;flex-direction:column;justify-content:center;gap:.7rem;background:rgba(2,8,41,.55)}
 .calc div{display:flex;justify-content:space-between;gap:1rem;color:var(--mute);opacity:0;transform:translateY(.6rem);transition:opacity .6s,transform .6s var(--e);transition-delay:calc(.3s + var(--k)*.35s)}.in .calc div{opacity:1;transform:none}
 .calc b{color:#fff;direction:ltr}.calc .tt{border-top:1px solid var(--line);padding-top:.8rem;color:#fff;font-weight:600}.calc .tt b{color:var(--lime);font-size:1.3rem;font-family:Heebo,sans-serif}
@@ -410,8 +431,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .resp{margin-top:1.4rem;padding:.9rem 1.1rem;border-radius:1rem;background:rgba(2,8,41,.4);border:1px solid var(--line);font-size:.98rem;color:rgba(255,255,255,.85)}
 .dn b{direction:ltr}.days .dn small{font-size:.72rem}.days .dn b{font-size:1.45rem}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
-@media (max-width:900px){.wu,.wu.w{grid-column:span 3}.wu:nth-child(3){grid-column:1/-1}.wu:nth-child(3) .im{aspect-ratio:2}.tpa{grid-template-columns:1fr;gap:2.2rem}.mapbox{max-width:26rem;margin-inline:auto;width:100%}.deal{grid-template-columns:1fr}.ils{grid-template-columns:1fr}.mt{grid-template-columns:2rem 1fr 1fr;align-items:start;row-gap:.7rem}.mt h3{grid-column:2/-1}.mt div:nth-of-type(1){grid-column:2}}
-@media (max-width:620px){.duo.tri{grid-template-columns:1fr}.wus{grid-template-columns:1fr}.wu,.wu.w,.wu:nth-child(3){grid-column:auto}.wu:nth-child(3) .im{aspect-ratio:1.25}.days .dn b{font-size:1.05rem}.days .dn small{font-size:.6rem}.duo,.ils,.home,.how,.steps.five{grid-template-columns:1fr}.day{grid-template-columns:3.4rem 1fr;gap:.9rem;align-items:start}.dn{width:3.4rem;height:3.4rem}.dn b{font-size:1.35rem}.dn small{font-size:.68rem}.days::before,.days .prog{inset-inline-start:1.65rem}.dc{padding:1.2rem}
+@media (max-width:900px){.wu,.wu.w,.wu.pics,.wu.cost,.wu.reno{grid-column:1/-1}.wu.pics .mosaic,.wu.reno .mosaic{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));min-height:16rem;aspect-ratio:1.28}.tpa{grid-template-columns:1fr;gap:2.2rem}.mapbox{max-width:26rem;margin-inline:auto;width:100%}.deal{grid-template-columns:1fr}.ils{grid-template-columns:1fr}.mt{grid-template-columns:2rem 1fr 1fr;align-items:start;row-gap:.7rem}.mt h3{grid-column:2/-1}.mt div:nth-of-type(1){grid-column:2}}
+@media (max-width:620px){.duo.tri{grid-template-columns:1fr}.wus{grid-template-columns:1fr}.wu,.wu.w,.wu.pics,.wu.cost,.wu.reno{grid-column:auto}.wu.pics .mosaic,.wu.reno .mosaic{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,minmax(0,1fr));min-height:22rem;aspect-ratio:.78}.days .dn b{font-size:1.05rem}.days .dn small{font-size:.6rem}.duo,.ils,.home,.how,.steps.five{grid-template-columns:1fr}.day{grid-template-columns:3.4rem 1fr;gap:.9rem;align-items:start}.dn{width:3.4rem;height:3.4rem}.dn b{font-size:1.35rem}.dn small{font-size:.68rem}.days::before,.days .prog{inset-inline-start:1.65rem}.dc{padding:1.2rem}
  .tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--g)*-1);padding:.3rem var(--g);scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{flex:none}.st{min-height:130vh}.res{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.fl .route,.home path{stroke-dashoffset:0}.tk i{transform:none}.calc div{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
@@ -426,12 +447,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <main id="top">
 <section class="hero"><div class="wrap">
   <div>
-    <div class="live go fadein" style="--d:.05s"><span class="pulse"></span><b>סבב ראשון</b> · <span>שני עד חמישי, <bdi dir="ltr">11–14.1.2027</bdi></span></div>
-    <h1><span class="l"><span style="--i:0">מאחורי הקלעים</span></span><span class="l"><span style="--i:1">של הנדל״ן</span></span><span class="l"><span style="--i:2"><em>בארה״ב</em></span></span></h1>
-    <p class="lede fadein" style="--d:.6s">כולם מלמדים איך עושים נדל״ן. אנחנו לוקחים אתכם איתנו לעבודה: ארבעה ימים בפלורידה, בתוך הנכסים שלנו, עם אורי זוגלובק ומקה קטן.</p>
-    <p class="lede fadein" style="--d:.7s;margin-top:.9rem">אתם באים איתנו אל מאחורי הקלעים, לדברים שלא תלמדו בקורס. תראו את העבודה בלייב, ותלמדו מהניסיון של מי שעשו מאות עסקאות.</p>
-    <div class="hero-cta fadein" style="--d:.8s"><a class="btn big" href="#reg">שריינו מקום <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a><a class="btn big gh" href="#days">למסלול המלא</a></div>
-    <div class="meta fadein" style="--d:1s"><span><b>4</b> ימים</span><span><b>20</b> מקומות</span><span dir="ltr"><b>On the job</b> training</span><span><b>בעברית</b></span></div>
+    <div class="live go fadein" style="--d:.05s"><span class="pulse"></span><b>סבב ראשון</b> · <span>20 מקומות בלבד · <bdi dir="ltr">11–14.1.2027</bdi></span></div>
+    <h1><span class="l"><span style="--i:0">לא שקפים.</span></span><span class="l"><span style="--i:1">לא יוטיוב.</span></span><span class="l"><span style="--i:2"><em>נכסים בפלורידה</em></span></span></h1>
+    <p class="lede fadein" style="--d:.6s">תפסיקו ללמוד נדל״ן בארה״ב מהמסך. ארבעה ימים בתוך הנכסים שלנו, עם אורי זוגלובק ומקה קטן: מפעילים שקונים, משפצים, משכירים ומוכרים בפלורידה.</p>
+    <p class="lede fadein" style="--d:.7s;margin-top:.9rem">לפני שמעבירים כסף לחו״ל, רואים שיפוץ חי, מפרקים תקציב שורה אחרי שורה, ושומעים למה קונים ולמה מוותרים. זה on the job training בתוך עסק פעיל.</p>
+    <div class="hero-cta fadein" style="--d:.8s"><a class="btn big" href="#reg">שריינו מקום בסבב הראשון <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a><a class="btn big gh" href="#days">למסלול המלא</a></div>
+    <div class="meta fadein" style="--d:1s"><span><b>4</b> ימים</span><span><b>20</b> מקומות בלבד</span><span dir="ltr"><b>On the job</b> training</span><span><b>בעברית</b></span></div>
   </div>
   <div class="mapbox"><svg class="fl" viewBox="-60 0 500 690" role="img" aria-label="מפת פלורידה עם ארבע תחנות המסלול: טמפה, קלירווטר וסנט פיט, ג׳קסונוויל, ווינטר הייבן">
 <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a4be0" stop-opacity=".55"/><stop offset="1" stop-color="#0b1f8a" stop-opacity=".25"/></linearGradient>
@@ -441,29 +462,29 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 <section class="st" id="st"><div class="pin"><div class="wrap">
   <div class="kick">זה לא קורס</div>
-  <p data-words>כולם מלמדים איך עושים נדל״ן. [אנחנו חולקים איתכם ניסיון מהשטח.] תיכנסו איתנו לנכס בפעם הראשונה, תראו אותנו מחשבים עלויות, ותשמעו למה קנינו, מה עבד ומה לא עבד. [זה לא קורס. זה on the job training.]</p>
+  <p data-words>כולם מוכרים תיאוריה מהפודיום. [משקיעים מעבירים כסף אמיתי לחו״ל בלי לראות שיפוץ חי, בלי פירוק תקציב אמיתי, ובלי להבין למה מפעילים מנוסים מוותרים על נכס.] כאן נכנסים לעבודה עצמה: נכס בפעם הראשונה, חישוב עלויות, ולמה קנינו או ויתרנו. [זה לא קורס. זה on the job training בתוך עסק נדל״ן פעיל בארה״ב.]</p>
 </div></div></section>
 
 <section class="sec" style="padding-top:2rem"><div class="wrap">
   <h2 data-rv>ארבעה ימים <span class="lime">בתוך העבודה שלנו</span></h2>
   <div class="wus">
-    <article class="wu" data-rv><div class="im"><img src="assets/f7.jpg" alt="בית ישן מוקף צמחייה, לפני קנייה" loading="lazy"></div><div class="tx"><h3>נכנסים איתנו לנכס בפעם הראשונה</h3><p>נכס שעוד לא קנינו. רואים על מה אנחנו מסתכלים, מה אנחנו שואלים ומתי אנחנו מוותרים.</p></div></article>
-    <article class="wu" data-rv style="--d:.1s"><div class="calc" aria-hidden="true"><div style="--k:0"><span>מחיר מכירה צפוי</span><b class="num">+</b></div><div style="--k:1"><span>שיפוץ</span><b class="num">−</b></div><div style="--k:2"><span>מימון והחזקה</span><b class="num">−</b></div><div style="--k:3"><span>סגירה ותיווך</span><b class="num">−</b></div><div class="tt" style="--k:4"><span>כמה מותר לשלם?</span><b>=</b></div></div><div class="tx"><h3>רואים אותנו מחשבים עלויות</h3><p>השיפוץ, המימון, ההחזקה והמכירה, שורה אחרי שורה, עד למחיר שאנחנו מוכנים לשלם.</p></div></article>
-    <article class="wu" data-rv style="--d:.2s"><div class="im"><img src="assets/f5.jpg" alt="חור בתקרה בנכס בשיפוץ" loading="lazy"></div><div class="tx"><h3>נכנסים לנכסים שאנחנו משפצים</h3><p>מראים לכם למה קנינו, מה עבד ומה לא עבד.</p></div></article>
-    <article class="wu w gl" data-rv><div class="tx"><h3>פוגשים מלווה</h3><p>שואלים את מי שנותן את הכסף: מה הוא בודק, ומה הוא דורש ממשקיע זר.</p></div></article>
-    <article class="wu w gl" data-rv style="--d:.1s"><div class="tx"><h3>פוגשים ברוקר</h3><p>שומעים ממי שעובד בשוק כל יום איך מגיעים לעסקאות, ומה קורה עכשיו באזור.</p></div></article>
+    <article class="wu pics" data-rv><div class="im mosaic" role="group" aria-label="נכסים שביקרנו בהם בפעם הראשונה"><img src="assets/f7.jpg" alt="בית ישן מוקף צמחייה, לפני קנייה" loading="lazy"><img src="assets/f12.jpg" alt="בית עם חצר לא מטופחת, לפני קנייה" loading="lazy"><img src="assets/f11.jpg" alt="מרפסת מוזנחת בנכס לפני קנייה" loading="lazy"><img src="assets/p-duplex.jpg" alt="דופלקס צהוב בחצר פתוחה" loading="lazy"><img src="assets/p-tampa.jpg" alt="דופלקס אפור בטמפה" loading="lazy"><img src="assets/p-largo.jpg" alt="שורת בתים בלארגו" loading="lazy"></div><div class="tx"><h3>נכנסים איתנו לנכס בפעם הראשונה</h3><p>נכס שעוד לא קנינו. רואים על מה מסתכלים, מה שואלים, ומתי מוותרים. כך מזהים מלכודות יקרות לפני שקונים.</p></div></article>
+    <article class="wu cost" data-rv style="--d:.1s"><div class="calc" aria-hidden="true"><div style="--k:0"><span>מחיר מכירה צפוי</span><b class="num">+</b></div><div style="--k:1"><span>שיפוץ</span><b class="num">−</b></div><div style="--k:2"><span>מימון והחזקה</span><b class="num">−</b></div><div style="--k:3"><span>סגירה ותיווך</span><b class="num">−</b></div><div class="tt" style="--k:4"><span>כמה מותר לשלם?</span><b>=</b></div></div><div class="tx"><h3>רואים אותנו מחשבים עלויות</h3><p>השיפוץ, המימון, ההחזקה והמכירה, שורה אחרי שורה, עד למחיר שאנחנו מוכנים לשלם. כדי שהשיפוץ לא יחרוג מהתקציב.</p></div></article>
+    <article class="wu reno" data-rv style="--d:.2s"><div class="im mosaic" role="group" aria-label="נכסים בשיפוץ"><img src="assets/f5.jpg" alt="חור בתקרה בנכס בשיפוץ" loading="lazy"><img src="assets/f3.jpg" alt="מבנה בשיפוץ עם קירות דיקט" loading="lazy"><img src="assets/f13.jpg" alt="עבודת גג על נכס בשיפוץ" loading="lazy"><img src="assets/f14.jpg" alt="עובדים בתוך נכס בשיפוץ" loading="lazy"><img src="assets/p-gutted.jpg" alt="חלל פנים מפורק לפני שיפוץ" loading="lazy"><img src="assets/p-reno-room.jpg" alt="חדר במהלך שיפוץ" loading="lazy"></div><div class="tx"><h3>נכנסים לנכסים שאנחנו משפצים</h3><p>שיפוץ חי, לא תמונה אחרי. מראים לכם למה קנינו, מה עבד ומה לא עבד.</p></div></article>
+    <article class="wu w gl" data-rv><div class="tx"><h3>פוגשים מלווה</h3><p>יושבים מול מי שנותן את הכסף בארה״ב: מה הוא בודק, ומה הוא דורש ממשקיע זר.</p></div></article>
+    <article class="wu w gl" data-rv style="--d:.1s"><div class="tx"><h3>פוגשים ברוקר</h3><p>שומעים מברוקר מקומי פעיל איך מגיעים לעסקאות בשוק, ומה קורה עכשיו באזור.</p></div></article>
   </div>
 </div></section>
 
 <section class="sec" id="days"><div class="wrap">
   <div class="kick" data-rv>המסלול</div>
   <h2 data-rv>ארבעה ימים, <span class="lime">ארבעה אזורים בפלורידה</span></h2>
-  <ol class="days" id="dl"><span class="prog" aria-hidden="true"></span><li class="day" data-rv><div class="dn"><small>יום שני</small><b class="num">11.1</b></div><div class="dc gl"><h3>טמפה</h3><p>מתחילים ב-9:00 עם קפה וקרואסון, ועוברים על הדרך שבה אנחנו עובדים. אחר כך יוצאים לארבעת הנכסים שלנו בעיר.</p><div class="tags"><span>קפה וקרואסון ב-9:00</span><span>4 נכסים</span></div></div></li><li class="day" data-rv><div class="dn"><small>יום שלישי</small><b class="num">12.1</b></div><div class="dc gl"><h3>קלירווטר, לארגו וסנט פיט</h3><p>בבוקר שבעה דופלקסים ובניין של 5 יחידות. אחרי ההפסקה בניין של 8 יחידות שמכרנו, בית באמצע שיפוץ ושני פרויקטים בלארגו.</p><div class="tags"><span>7 דופלקסים</span><span>2 בניינים</span><span>שיפוץ פעיל</span></div></div></li><li class="day" data-rv><div class="dn"><small>יום רביעי</small><b class="num">13.1</b></div><div class="dc gl"><h3>ג׳קסונוויל</h3><p>נכסים בכל השלבים: בשיפוץ, גמורים, בשיווק ומושכרים. בודקים יחד נכסים שעומדים למכירה. את הלילה הזה אפשר לישון בג׳קסונוויל.</p><div class="tags"><span>כ-12 נכסים</span><span>נכסים שעוד לא קנינו</span></div></div></li><li class="day" data-rv><div class="dn"><small>יום חמישי</small><b class="num">14.1</b></div><div class="dc gl"><h3>ווינטר הייבן</h3><p>מבקרים בבניין דירות להשכרה שאנחנו מפעילים, ויושבים יחד לסיכום הסיור, עם זמן לשאלות ותשובות.</p><div class="tags"><span>12 יחידות דיור</span><span>סיכום ושאלות</span></div></div></li></ol>
+  <ol class="days" id="dl"><span class="prog" aria-hidden="true"></span><li class="day" data-rv><div class="dn"><small>יום שני</small><b class="num">11.1</b></div><div class="dc gl"><h3>טמפה</h3><p>מתחילים ב-9:00 עם קפה וקרואסון, ומפרקים את שיטת העבודה. אחר כך יוצאים לארבעת הנכסים שלנו בעיר: רואים מה בודקים בשטח לפני שמחליטים.</p><div class="tags"><span>קפה וקרואסון ב-9:00</span><span>4 נכסים</span></div></div></li><li class="day" data-rv><div class="dn"><small>יום שלישי</small><b class="num">12.1</b></div><div class="dc gl"><h3>קלירווטר, לארגו וסנט פיט</h3><p>בבוקר שבעה דופלקסים ובניין של 5 יחידות. אחרי ההפסקה בניין של 8 יחידות שמכרנו, בית באמצע שיפוץ ושני פרויקטים בלארגו. בסוף היום רואים נכסים בשלבים שונים, מקנייה ועד מכירה.</p><div class="tags"><span>7 דופלקסים</span><span>2 בניינים</span><span>שיפוץ פעיל</span></div></div></li><li class="day" data-rv><div class="dn"><small>יום רביעי</small><b class="num">13.1</b></div><div class="dc gl"><h3>ג׳קסונוויל</h3><p>כ-12 נכסים בכל השלבים: בשיפוץ, גמורים, בשיווק ומושכרים. בודקים יחד נכסים שעומדים למכירה, כולל כאלה שעוד לא קנינו. את הלילה הזה אפשר לישון בג׳קסונוויל.</p><div class="tags"><span>כ-12 נכסים</span><span>נכסים שעוד לא קנינו</span></div></div></li><li class="day" data-rv><div class="dn"><small>יום חמישי</small><b class="num">14.1</b></div><div class="dc gl"><h3>ווינטר הייבן</h3><p>מבקרים בבניין של 12 יחידות דיור להשכרה שאנחנו מפעילים, ויושבים יחד לסיכום: מה ראיתם, מה שואלים, ומה לוקחים הביתה. זמן לשאלות ותשובות.</p><div class="tags"><span>12 יחידות דיור</span><span>סיכום ושאלות</span></div></div></li></ol>
   <p class="src">התוכנית עשויה להשתנות לפי זמינות הנכסים והשוכרים.</p>
 </div></section>
 
 <section class="sec"><div class="wrap tpa">
-  <div><h2 data-rv>למה אנחנו עובדים המון <span class="lime">בטמפה ביי?</span></h2><p class="sub" data-rv>בסיור תראו מה מיוחד בטמפה ובסנט פיט: רחוב אחרי רחוב, מתוך הנכסים.</p></div>
+  <div><h2 data-rv>למה אנחנו עובדים המון <span class="lime">בטמפה ביי?</span></h2><p class="sub" data-rv>בסיור תראו את השוק מבפנים: רחוב אחרי רחוב, מתוך הנכסים, לא ממפה במצגת.</p></div>
   <ul>
     <li data-rv><h3>אנחנו שם</h3><p>הבסיס שלנו בקלירווטר. אנחנו מכירים את הרחובות, את הקבלנים ואת המחירים.</p></li>
     <li data-rv><h3>אנשים עוברים לשם</h3><p>מאז 2006 אוכלוסיית טמפה ביי גדלה ב-27%, לעומת 14% בכל ארה״ב.</p></li>
@@ -472,9 +493,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </div></section>
 
 <section class="sec" style="padding-top:2rem"><div class="wrap">
-  <h2 data-rv>קבוצה קטנה, <span class="lime">נכסים אמיתיים.</span></h2>
+  <h2 data-rv>לא מצגות. <span class="lime">עסקאות אמיתיות מהשטח.</span></h2>
   <div class="stats">
-    <div class="stat" data-rv><b class="num lime" data-count="20">20</b><p>משתתפים בקבוצה אחת, כדי שכל אחד יוכל לשאול ולראות מקרוב</p><span class="bar"></span></div>
+    <div class="stat" data-rv><b class="num lime" data-count="20">20</b><p>משתתפים לכל היותר, כדי שכל אחד יוכל לשאול ולראות מקרוב</p><span class="bar"></span></div>
     <div class="stat" data-rv style="--d:.1s"><b class="num" data-count="4">4</b><p>ימים בשטח, בין הנכסים</p><span class="bar"></span></div>
     <div class="stat" data-rv style="--d:.2s"><b class="num" data-count="5">5</b><p>שיטות, על עסקאות שעשינו</p><span class="bar"></span></div>
     <div class="stat" data-rv><b class="num" data-count="19">19</b><p>נכסים שנרכשו, מתוכם 6 מכירות שהושלמו</p><span class="bar"></span></div>
@@ -486,21 +507,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 <section class="sec" id="deals"><div class="wrap">
   <div class="kick" data-rv>המספרים פתוחים</div>
-  <h2 data-rv>העסקאות <span class="lime">שנפרק יחד</span></h2>
+  <h2 data-rv>לא מצגות. <span class="lime">עסקאות אמיתיות מהשטח, מספר אחרי מספר</span></h2>
   <p class="sub" data-rv>בחרו עסקה וראו מה נכנס ומה יצא. בסיור עוברים על השורות שמתחת: מימון, סגירה, החזקה, ניהול ומס.</p>
   <div class="tabs" role="tablist" aria-label="עסקאות"><button role="tab" id="t0" aria-controls="d0" aria-selected="true" tabindex="0">5 יחידות, לארגו</button><button role="tab" id="t1" aria-controls="d1" aria-selected="false" tabindex="-1">8 יחידות, קנת׳ סיטי</button><button role="tab" id="t2" aria-controls="d2" aria-selected="false" tabindex="-1">בית ומגרש, טמפה</button><button role="tab" id="t3" aria-controls="d3" aria-selected="false" tabindex="-1">שלושה דופלקסים</button><button role="tab" id="t4" aria-controls="d4" aria-selected="false" tabindex="-1">פליפ, קלירווטר</button><button role="tab" id="t5" aria-controls="d5" aria-selected="false" tabindex="-1">עסקה, שתי יציאות</button></div>
   <div id="pans"><div class="deal gl" role="tabpanel" id="d0" aria-labelledby="t0"><div class="dt"><span class="tag">BRRRR שהושלם</span><h3>$97,000 במזומן ביד, בלי מס הכנסה</h3><p>קנינו, שיפצנו, השכרנו ומימנו מחדש. שכר הדירה מחמש היחידות יחד: $9,500 בחודש, ברוטו.</p></div><div class="bars2"><div class="br "><span>מחיר קנייה</span><div class="tk"><i style="--w:45.4%"></i></div><b class="num">$420,000</b></div><div class="br m"><span>שיפוץ והחזקה, בערך</span><div class="tk"><i style="--w:21.6%"></i></div><b class="num">$200,000</b></div><div class="br k"><span>שמאות לפני המימון</span><div class="tk"><i style="--w:100.0%"></i></div><b class="num">$925,000</b></div></div><div class="res"><div><b class="num">$620,000</b><span>עלות כוללת, בערך</span></div><div><b class="num">$625,000</b><span>הלוואה חדשה, כ-68% מהשמאות</span></div><div><b class="num">$97,000</b><span>נכנסו לחשבון</span></div></div><p class="note">בארה״ב כסף מהלוואה לא נחשב הכנסה, כי צריך להחזיר אותו. מימון מחדש: בסביבות ספטמבר 2026. את המיסוי בישראל בודקים עם רואה חשבון.</p></div><div class="deal gl" role="tabpanel" id="d1" aria-labelledby="t1" hidden><div class="dt"><span class="tag">עסקה שהושלמה</span><h3>קנינו, שיפצנו ומכרנו</h3><p>בניין דירות ליד סנט פטרסבורג, כ-20 חודשים מהקנייה ועד המכירה.</p></div><div class="bars2"><div class="br "><span>מחיר קנייה</span><div class="tk"><i style="--w:64.5%"></i></div><b class="num">$1,145,000</b></div><div class="br m"><span>שיפוץ</span><div class="tk"><i style="--w:11.5%"></i></div><b class="num">$205,000</b></div><div class="br k"><span>מחיר מכירה</span><div class="tk"><i style="--w:100.0%"></i></div><b class="num">$1,775,000</b></div></div><div class="res"><div><b class="num">$1,350,000</b><span>קנייה ושיפוץ יחד</span></div><div><b class="num">$425,000</b><span>רווח גולמי</span></div></div><p class="note">רווח גולמי: מחיר המכירה פחות קנייה ושיפוץ, לפני מימון, סגירה, תיווך ומס. מחירי קנייה ומכירה: MLS.</p></div><div class="deal gl" role="tabpanel" id="d2" aria-labelledby="t2" hidden><div class="dt"><span class="tag">מוחזק להשכרה</span><h3>מכרנו את המגרש והשארנו את הבית</h3><p>בית בן יותר מ-100 שנה עם שטח ריק לידו. הפרדנו את השטח, מכרנו אותו והמשכנו להחזיק בבית.</p></div><div class="bars2"><div class="br "><span>מחיר קנייה</span><div class="tk"><i style="--w:55.9%"></i></div><b class="num">$237,500</b></div><div class="br m"><span>שיפוץ, בערך</span><div class="tk"><i style="--w:35.3%"></i></div><b class="num">$150,000</b></div><div class="br b"><span>מכירת המגרש</span><div class="tk"><i style="--w:29.4%"></i></div><b class="num">$125,000</b></div><div class="br k"><span>שמאות של הבית</span><div class="tk"><i style="--w:100.0%"></i></div><b class="num">$425,000</b></div></div><div class="res"><div><b class="num">$262,500</b><span>עלות נטו, אחרי מכירת המגרש</span></div><div><b class="num">$325,000</b><span>הלוואה חדשה, כ-76% מהשמאות</span></div><div><b class="num">$3,200</b><span>לחודש ברוטו, בהשכרה ל-6 חודשים</span></div></div><p class="note">עלות נטו: קנייה ושיפוץ פחות מכירת המגרש, לפני עלויות מימון, סגירה והחזקה.</p></div><div class="deal gl" role="tabpanel" id="d3" aria-labelledby="t3" hidden><div class="dt"><span class="tag">שלוש מכירות שהושלמו</span><h3>$250,500 רווח גולמי יחד</h3><p>שניים בקלירווטר ואחד בטמפה. שיפוץ קל וכשנתיים של החזקה בכל אחד. גם עסקאות פשוטות מצטברות.</p></div><div class="bars2"><div class="br "><span>קנייה, שלושתם</span><div class="tk"><i style="--w:74.8%"></i></div><b class="num">$982,000</b></div><div class="br m"><span>שיפוץ, בערך</span><div class="tk"><i style="--w:6.1%"></i></div><b class="num">$80,000</b></div><div class="br k"><span>מכירה, שלושתם</span><div class="tk"><i style="--w:100.0%"></i></div><b class="num">$1,312,500</b></div></div><div class="res"><div><b class="num">$105,000</b><span>דופלקס בקלירווטר</span></div><div><b class="num">$80,500</b><span>דופלקס בטמפה</span></div><div><b class="num">$65,000</b><span>דופלקס נוסף בקלירווטר</span></div></div><p class="note">רווח גולמי: מכירה פחות קנייה ושיפוץ, לפני מימון, החזקה, סגירה, תיווך ומס. מחירי קנייה ומכירה: רישומים ציבוריים ו-MLS.</p></div><div class="deal gl" role="tabpanel" id="d4" aria-labelledby="t4" hidden><div class="dt"><span class="tag plan">נתוני תכנון, עוד לא נמכר</span><h3>בראבו דרייב: כך בנויה עסקת פליפ</h3><p>מתחילים ממחיר המכירה הצפוי, וממנו חוזרים אחורה אל מחיר הקנייה. בסיור עוברים על כל שורה.</p></div><div class="bars2"><div class="br "><span>מחיר קנייה</span><div class="tk"><i style="--w:64.0%"></i></div><b class="num">$400,000</b></div><div class="br m"><span>תקציב שיפוץ</span><div class="tk"><i style="--w:14.4%"></i></div><b class="num">$90,000</b></div><div class="br k"><span>מחיר מכירה צפוי</span><div class="tk"><i style="--w:100.0%"></i></div><b class="num">$625,000</b></div></div><div class="res"><div><b class="num">$135,000</b><span>הפער לפני כל שאר העלויות</span></div></div><p class="note">מחיר המכירה הוא הערכה. מהפער יורדים מימון, סגירה, החזקה, תיווך ומס.</p></div><div class="deal gl" role="tabpanel" id="d5" aria-labelledby="t5" hidden><div class="dt"><span class="tag plan">נתוני תכנון</span><h3>לארגו: מגרש אחד שמתחלק לשניים</h3><p>הבית משופץ ונמכר, והחלק הפנוי נמכר כמגרש נפרד. לומדים לזהות מגרש שאפשר לחלק, ולבדוק מול העירייה לפני הקנייה.</p></div><div class="bars2"><div class="br "><span>קנייה</span><div class="tk"><i style="--w:65.0%"></i></div><b class="num">$260,000</b></div><div class="br m"><span>שיפוץ</span><div class="tk"><i style="--w:20.0%"></i></div><b class="num">$80,000</b></div><div class="br k"><span>הבית המשופץ, צפוי</span><div class="tk"><i style="--w:100.0%"></i></div><b class="num">$400,000</b></div><div class="br b"><span>המגרש שהופרד, צפוי</span><div class="tk"><i style="--w:23.8%"></i></div><b class="num">$95,000</b></div></div><div class="res"><div><b class="num">$340,000</b><span>מה נכנס</span></div><div><b class="num">$495,000</b><span>מה אמור לצאת</span></div></div><p class="note">הסיכון: אישור החלוקה, לוחות הזמנים ועלויות שלא מופיעות במודעה. הנתונים לפני מימון, סגירה, חלוקה, תיווך ומס.</p></div></div>
 </div></section>
 
 <section class="sec" style="padding-top:2rem"><div class="wrap">
-  <h2 data-rv>חמש שיטות, <span class="lime">ורואים את כולן בשטח</span></h2>
+  <h2 data-rv>חמש שיטות, <span class="lime">ורואים אותן על נכסים אמיתיים</span></h2>
   <div class="mts"><div class="mt" data-rv style="--d:0.00s"><i class="num">01</i><h3>פליפ</h3><div><small>איך מרוויחים</small>קונים, משפצים ומוכרים ביוקר יותר</div><div><small>מה בודקים קודם</small>שווי אחרי שיפוץ ועלות העבודה</div></div><div class="mt" data-rv style="--d:0.07s"><i class="num">02</i><h3>קנייה והחזקה</h3><div><small>איך מרוויחים</small>שכירות היום, עליית ערך לאורך זמן</div><div><small>מה בודקים קודם</small>מיקום, מצב הבניין ותזרים</div></div><div class="mt" data-rv style="--d:0.14s"><i class="num">03</i><h3>השכרה לטווח ארוך</h3><div><small>איך מרוויחים</small>הכנסה חודשית קבועה מחוזה שנתי</div><div><small>מה בודקים קודם</small>שכר דירה מול כל ההוצאות</div></div><div class="mt" data-rv style="--d:0.21s"><i class="num">04</i><h3>השכרה לטווח קצר</h3><div><small>איך מרוויחים</small>תשלום לפי לילה, למשל ב-Airbnb</div><div><small>מה בודקים קודם</small>תקנות העיר, תפוסה ועלות ניהול</div></div><div class="mt" data-rv style="--d:0.28s"><i class="num">05</i><h3><span dir="ltr">BRRRR</span></h3><div><small>איך מרוויחים</small>משפצים, משכירים וממחזרים את ההון</div><div><small>מה בודקים קודם</small>תנאי המימון מחדש</div></div></div>
-  <p class="sub" data-rv>כך תוכלו להבין איזו שיטה מתאימה להון, לזמן ולסיכון שלכם.</p>
+  <p class="sub" data-rv>כך מבינים איזו שיטה מתאימה להון, לזמן ולסיכון שלכם, אחרי שרואים אותה בשטח.</p>
 </div></section>
 
 <section class="sec" style="padding-bottom:4rem"><div class="wrap">
   <h2 data-rv>ככה זה נראה <span class="lime">לפני, באמצע ואחרי</span></h2>
-  <p class="sub" data-rv>צילומים אמיתיים מאתרים שלנו בפלורידה.</p></div>
+  <p class="sub" data-rv>צילומים אמיתיים מהנכסים שלנו בפלורידה. לא סטוק, לא הדמיה.</p></div>
   <div class="mq" style="--t:70s;margin-top:2.4rem" data-mq="1,2,3,4,5,6,7"></div>
   <div class="mq rev" style="--t:80s" data-mq="8,9,10,11,13,12,14"></div>
 </section>
@@ -509,30 +530,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   <div class="kick" data-rv>מי אנחנו</div>
   <h2 data-rv>השותפים <span class="lime">שעושים את זה בשטח</span></h2>
   <div class="duo tri">
-    <article class="who" data-rv><div class="im"><img src="assets/uri.jpg" alt="אורי זוגלובק" loading="lazy"></div><div class="tx"><h3>אורי זוגלובק</h3><div class="rl">שותף ב-<bdi>UBM Ventures</bdi></div><p><bdi>Co-Founder</bdi> של <bdi>Soglowek Family Office</bdi>.</p></div></article>
-    <article class="who" data-rv style="--d:.1s"><div class="im"><img src="assets/meke.jpg" alt="אלברטו (מקה) קטן" loading="lazy"></div><div class="tx"><h3>אלברטו (מקה) קטן</h3><div class="rl">שותף ב-<bdi>UBM Ventures</bdi></div><p>יזם בעל ניסיון ארוך בבניית פורטפוליו.</p></div></article>
+    <article class="who" data-rv><div class="im"><img src="assets/uri.jpg" alt="אורי זוגלובק" loading="lazy"></div><div class="tx"><h3>אורי זוגלובק</h3><div class="rl">שותף ב-<bdi>UBM Ventures</bdi></div><p><bdi>Co-Founder</bdi> של <bdi>Soglowek Family Office</bdi>. 21 שנות שותפות עם מקה, מתוך העבודה בשטח.</p></div></article>
+    <article class="who" data-rv style="--d:.1s"><div class="im"><img src="assets/meke.jpg" alt="אלברטו (מקה) קטן" loading="lazy"></div><div class="tx"><h3>אלברטו (מקה) קטן</h3><div class="rl">שותף ב-<bdi>UBM Ventures</bdi></div><p>יזם בעל ניסיון ארוך בבניית פורטפוליו. 21 שנות שותפות עם אורי.</p></div></article>
     <article class="who" data-rv style="--d:.2s"><div class="im"><img src="assets/beau.jpg" alt="Beau Vuillemot" loading="lazy"></div><div class="tx"><h3><bdi>Beau Vuillemot</bdi></h3><div class="rl">שותף ב-<bdi>UBM Ventures</bdi></div><p>הקים מותג מוביל בעולם ה-<bdi>Ecomm</bdi> ומתמחה בהקמת חברות.</p></div></article>
   </div>
 </div></section>
 
 <section class="sec" style="padding-top:2rem"><div class="wrap">
   <h2 data-rv>עם מה חוזרים הביתה</h2>
-  <ul class="home"><li data-rv style="--d:0.00s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>דרך לנתח עסקה</h3><p>איך אנחנו מחשבים שווי אחרי שיפוץ, תקציב ומחיר מקסימלי, כדי שתוכלו לעשות את זה גם מהבית.</p></div></li><li data-rv style="--d:0.08s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>עין לנכס</h3><p>לזהות בביקור מה יקר לתקן, מה קוסמטי ומתי לוותר.</p></div></li><li data-rv style="--d:0.00s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>היכרות עם השוק</h3><p>למה אנחנו עובדים המון בטמפה ביי, ומה שונה בג׳קסונוויל ובווינטר הייבן.</p></div></li><li data-rv style="--d:0.08s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>אנשים לעבוד איתם</h3><p>פוגשים מלווה וברוקר, ומבינים מי עוד צריך להיות בצוות.</p></div></li><li data-rv style="--d:0.00s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>תוכנית אישית</h3><p>לבחור שיטה, תקציב וצעד ראשון שמתאימים לכם.</p></div></li><li data-rv style="--d:0.08s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>קבוצה של משקיעים</h3><p>להכיר ישראלים שנמצאים באותו שלב ושואלים אותן שאלות.</p></div></li></ul>
+  <ul class="home"><li data-rv style="--d:0.00s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>דרך לנתח עסקה</h3><p>איך מחשבים שווי אחרי שיפוץ, תקציב ומחיר מקסימלי, כדי לפרק עסקה גם מהבית.</p></div></li><li data-rv style="--d:0.08s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>עין לנכס</h3><p>לזהות בביקור מה יקר לתקן, מה קוסמטי, ומתי לוותר לפני שקונים.</p></div></li><li data-rv style="--d:0.00s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>היכרות עם השוק</h3><p>למה אנחנו עובדים המון בטמפה ביי, ומה שונה בג׳קסונוויל ובווינטר הייבן.</p></div></li><li data-rv style="--d:0.08s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>קשר ישיר למלווה ולברוקר</h3><p>פוגשים מלווה וברוקר בארה״ב, ומבינים מי עוד צריך להיות בצוות.</p></div></li><li data-rv style="--d:0.00s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>תוכנית פעולה אישית</h3><p>לבחור שיטה, תקציב וצעד ראשון שמתאימים לכם.</p></div></li><li data-rv style="--d:0.08s"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>חדר של משקיעים רציניים</h3><p>להכיר ישראלים שנמצאים באותו שלב ושואלים אותן שאלות.</p></div></li></ul>
 </div></section>
 
 <section class="sec" id="reg"><div class="wrap">
   <div class="ticket" data-rv>
     <div class="l">
-      <div class="live go"><span class="pulse"></span><b>סבב ראשון</b> · 20 מקומות</div>
-      <h2 style="margin-top:1.2rem">מאחורי הקלעים בפלורידה</h2><p style="font-size:1.2rem;font-weight:600;margin-top:.6rem">יום שני 11.1 עד יום חמישי 14.1.2027</p>
-      <ul><li>ארבעה ימים בתוך הנכסים שלנו, בעברית, עם אורי ומקה</li><li>המספרים של העסקאות: קנייה, שיפוץ, שכירות ומכירה</li><li>מפגש עם מלווה ועם ברוקר</li></ul>
+      <div class="live go"><span class="pulse"></span><b>סבב ראשון</b> · 20 מקומות בלבד</div>
+      <h2 style="margin-top:1.2rem">ארבעה ימים בתוך הנכסים</h2><p style="font-size:1.2rem;font-weight:600;margin-top:.6rem">יום שני 11.1 עד יום חמישי 14.1.2027</p>
+      <ul><li>קבוצה של עד 20, כדי שלכל משתתף תהיה גישה ישירה ותשובות</li><li>המספרים של העסקאות: קנייה, שיפוץ, שכירות ומכירה</li><li>מפגש עם מלווה ועם ברוקר, בעברית, עם אורי ומקה</li></ul>
       <p class="resp"><b>באחריותכם:</b> ויזה, נסיעות ומלונות.</p>
       <p class="resp"><b>גודל הקבוצה:</b> מ-5 אנשים. בפחות מ-5 תקבלו זיכוי לבחירתכם: החזר כספי, או מעבר לסבב אחר.</p>
       <p class="src">המחיר ותנאי ההרשמה יפורסמו בקרוב.</p>
     </div>
     <div class="r">
-      <h3 style="font-size:1.5rem">שריינו מקום</h3>
-      <p class="kform-sub">השאירו פרטים ונעדכן אתכם במייל ברגע שייסגרו התאריכים</p>
+      <h3 style="font-size:1.5rem">שריינו מקום בסבב הראשון</h3>
+      <p class="kform-sub">השאירו פרטים עכשיו, ותהיו ראשונים בתור כשייפתחו ההרשמה והמחיר.</p>
       <div class="kform">
         <script src="https://academy.soglowekcapital.com/forms/2149820869/embed.js"></script>
       </div>
@@ -545,6 +566,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   <h2 data-rv>שאלות נפוצות</h2>
   <div class="faq">
     <details data-rv><summary>זה קורס?</summary><p>לא. אתם מצטרפים לעבודה שלנו בשטח: נכנסים לנכסים, רואים איך אנחנו מחשבים ומחליטים, ופוגשים את האנשים שאנחנו עובדים איתם.</p></details>
+    <details data-rv><summary>מתאים גם למי שעדיין לא עשה עסקה ראשונה?</summary><p>כן. הסיור בנוי כדי לראות איך בודקים נכס, מחשבים עלויות ומחליטים. לא צריך עסקה קודמת כדי לשאול ולראות מקרוב.</p></details>
+    <details data-rv><summary>למה לטוס לפלורידה במקום ללמוד מהבית?</summary><p>כי שיפוץ חי, פירוק תקציב ומפגש עם מלווה וברוקר לא עוברים דרך מסך. רואים את העבודה במקום שבו היא קורית.</p></details>
     <details data-rv><summary>מתי זה קורה, וכמה זה עולה?</summary><p>הסבב הראשון מתקיים מיום שני 11.1.2027 עד יום חמישי 14.1.2027. המחיר ותנאי ההרשמה יפורסמו בקרוב.</p></details>
     <details data-rv><summary>מי מטפל בוויזה, בנסיעות ובמלונות?</summary><p>אתם. ויזה, נסיעות ומלונות הם באחריות המשתתפים. את הלילה של יום רביעי, 13.1, אפשר לישון בג׳קסונוויל.</p></details>
     <details data-rv><summary>כמה אנשים יש בקבוצה?</summary><p>הקבוצות הן מ-5 אנשים, ועד 20. אם יירשמו פחות מ-5 אנשים, תקבלו זיכוי לבחירתכם: החזר כספי, או מעבר לסבב אחר.</p></details>
@@ -554,13 +577,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </div></section>
 
 <section class="fin"><div class="wrap">
-  <h2 data-rv>בואו לראות את זה <span class="lime">מבפנים.</span></h2>
-  <p class="sub" data-rv>יום שני 11.1 עד יום חמישי 14.1.2027, פלורידה. 20 מקומות.</p>
-  <a class="btn big" href="#reg" data-rv>שריינו מקום <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+  <h2 data-rv>לפני שמעבירים כסף לחו״ל, <span class="lime">תראו את זה מבפנים.</span></h2>
+  <p class="sub" data-rv>יום שני 11.1 עד יום חמישי 14.1.2027, פלורידה. סבב ראשון, 20 מקומות בלבד.</p>
+  <a class="btn big" href="#reg" data-rv>שריינו מקום בסבב הראשון <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
 </div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 UBM Ventures</span><span>הסיור הוא למטרות לימוד. הוא אינו הצעה להשקעה ואינו הבטחה לרווח.</span></div></footer>
-<a class="btn fab" id="fab" href="#reg">שריינו מקום</a>
+<a class="btn fab" id="fab" href="#reg">שריינו מקום בסבב הראשון</a>
 <script>
 (function(){
   // marquee from site stills (duplicated list for seamless loop)
